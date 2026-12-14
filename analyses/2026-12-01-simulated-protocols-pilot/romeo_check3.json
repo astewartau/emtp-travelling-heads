@@ -1,0 +1,191 @@
+[
+ {
+  "acq": "prisma-simse17-run1",
+  "global_n_nonzero_pct": 3.57,
+  "deep_n_nonzero_pct": 0.75,
+  "d_iqr_rad": 1.074,
+  "deep_d_iqr_rad": 0.746
+ },
+ {
+  "acq": "prisma-local1mm-run1",
+  "global_n_nonzero_pct": 3.07,
+  "deep_n_nonzero_pct": 0.64,
+  "d_iqr_rad": 1.1,
+  "deep_d_iqr_rad": 0.768
+ },
+ {
+  "acq": "prisma-local-run1",
+  "global_n_nonzero_pct": 3.16,
+  "deep_n_nonzero_pct": 0.68,
+  "d_iqr_rad": 1.084,
+  "deep_d_iqr_rad": 0.758
+ },
+ {
+  "acq": "prisma-simse17-run2",
+  "global_n_nonzero_pct": 3.04,
+  "deep_n_nonzero_pct": 0.44,
+  "d_iqr_rad": 1.257,
+  "deep_d_iqr_rad": 0.846
+ },
+ {
+  "acq": "prisma-local1mm-run2",
+  "global_n_nonzero_pct": 2.88,
+  "deep_n_nonzero_pct": 0.48,
+  "d_iqr_rad": 1.24,
+  "deep_d_iqr_rad": 0.845
+ },
+ {
+  "acq": "prisma-local-run2",
+  "global_n_nonzero_pct": 2.93,
+  "deep_n_nonzero_pct": 0.54,
+  "d_iqr_rad": 1.21,
+  "deep_d_iqr_rad": 0.832
+ },
+ {
+  "acq": "prisma-simse17-run3",
+  "global_n_nonzero_pct": 3.39,
+  "deep_n_nonzero_pct": 0.45,
+  "d_iqr_rad": 1.259,
+  "deep_d_iqr_rad": 0.862
+ },
+ {
+  "acq": "prisma-local1mm-run3",
+  "global_n_nonzero_pct": 3.1,
+  "deep_n_nonzero_pct": 0.37,
+  "d_iqr_rad": 1.196,
+  "deep_d_iqr_rad": 0.824
+ },
+ {
+  "acq": "prisma-local-run3",
+  "global_n_nonzero_pct": 3.16,
+  "deep_n_nonzero_pct": 0.43,
+  "d_iqr_rad": 1.179,
+  "deep_d_iqr_rad": 0.815
+ },
+ {
+  "acq": "cimax-simse17-run1",
+  "global_n_nonzero_pct": 3.95,
+  "deep_n_nonzero_pct": 0.94,
+  "d_iqr_rad": 1.896,
+  "deep_d_iqr_rad": 1.401
+ },
+ {
+  "acq": "cimax-local1mm-run1",
+  "global_n_nonzero_pct": 3.7,
+  "deep_n_nonzero_pct": 0.83,
+  "d_iqr_rad": 1.805,
+  "deep_d_iqr_rad": 1.324
+ },
+ {
+  "acq": "cimax-local-run1",
+  "global_n_nonzero_pct": 3.87,
+  "deep_n_nonzero_pct": 0.92,
+  "d_iqr_rad": 1.79,
+  "deep_d_iqr_rad": 1.323
+ },
+ {
+  "acq": "cimax-simse17-run2",
+  "global_n_nonzero_pct": 3.83,
+  "deep_n_nonzero_pct": 0.93,
+  "d_iqr_rad": 1.848,
+  "deep_d_iqr_rad": 1.391
+ },
+ {
+  "acq": "cimax-local1mm-run2",
+  "global_n_nonzero_pct": 3.71,
+  "deep_n_nonzero_pct": 0.86,
+  "d_iqr_rad": 1.813,
+  "deep_d_iqr_rad": 1.341
+ },
+ {
+  "acq": "cimax-local-run2",
+  "global_n_nonzero_pct": 3.88,
+  "deep_n_nonzero_pct": 0.93,
+  "d_iqr_rad": 1.792,
+  "deep_d_iqr_rad": 1.338
+ },
+ {
+  "acq": "cimax-simse17-run3",
+  "global_n_nonzero_pct": 4.02,
+  "deep_n_nonzero_pct": 1.03,
+  "d_iqr_rad": 1.859,
+  "deep_d_iqr_rad": 1.423
+ },
+ {
+  "acq": "cimax-local1mm-run3",
+  "global_n_nonzero_pct": 3.73,
+  "deep_n_nonzero_pct": 0.86,
+  "d_iqr_rad": 1.81,
+  "deep_d_iqr_rad": 1.349
+ },
+ {
+  "acq": "cimax-local-run3",
+  "global_n_nonzero_pct": 3.91,
+  "deep_n_nonzero_pct": 0.93,
+  "d_iqr_rad": 1.796,
+  "deep_d_iqr_rad": 1.349
+ },
+ {
+  "acq": "skyra-simse17-run1",
+  "global_n_nonzero_pct": 4.9,
+  "deep_n_nonzero_pct": 1.18,
+  "d_iqr_rad": 1.732,
+  "deep_d_iqr_rad": 1.41
+ },
+ {
+  "acq": "skyra-local1mm-run1",
+  "global_n_nonzero_pct": 4.51,
+  "deep_n_nonzero_pct": 1.06,
+  "d_iqr_rad": 1.717,
+  "deep_d_iqr_rad": 1.347
+ },
+ {
+  "acq": "skyra-local-run1",
+  "global_n_nonzero_pct": 4.68,
+  "deep_n_nonzero_pct": 1.14,
+  "d_iqr_rad": 1.714,
+  "deep_d_iqr_rad": 1.351
+ },
+ {
+  "acq": "skyra-simse17-run2",
+  "global_n_nonzero_pct": 4.57,
+  "deep_n_nonzero_pct": 1.07,
+  "d_iqr_rad": 1.955,
+  "deep_d_iqr_rad": 1.443
+ },
+ {
+  "acq": "skyra-local1mm-run2",
+  "global_n_nonzero_pct": 4.28,
+  "deep_n_nonzero_pct": 0.87,
+  "d_iqr_rad": 1.868,
+  "deep_d_iqr_rad": 1.389
+ },
+ {
+  "acq": "skyra-local-run2",
+  "global_n_nonzero_pct": 4.5,
+  "deep_n_nonzero_pct": 0.94,
+  "d_iqr_rad": 1.878,
+  "deep_d_iqr_rad": 1.414
+ },
+ {
+  "acq": "skyra-simse17-run3",
+  "global_n_nonzero_pct": 5.44,
+  "deep_n_nonzero_pct": 0.88,
+  "d_iqr_rad": 1.652,
+  "deep_d_iqr_rad": 1.347
+ },
+ {
+  "acq": "skyra-local1mm-run3",
+  "global_n_nonzero_pct": 5.58,
+  "deep_n_nonzero_pct": 0.93,
+  "d_iqr_rad": 1.484,
+  "deep_d_iqr_rad": 1.253
+ },
+ {
+  "acq": "skyra-local-run3",
+  "global_n_nonzero_pct": 5.49,
+  "deep_n_nonzero_pct": 1.02,
+  "d_iqr_rad": 1.5,
+  "deep_d_iqr_rad": 1.273
+ }
+]

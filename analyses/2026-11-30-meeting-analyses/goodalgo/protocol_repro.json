@@ -1,0 +1,460 @@
+{
+ "rows": [
+  {
+   "scanner": "site6-ingenia",
+   "model": "Philips Ingenia",
+   "echoes": 6,
+   "te": "3\u201330.5",
+   "voxel": "1 \u00d7 1 \u00d7 1",
+   "d8": "similar",
+   "why": "",
+   "subjects": [
+    "s006001"
+   ],
+   "all": {
+    "local_vs_bridge": 2.9,
+    "test_retest_local": 3.5,
+    "test_retest_bridge": 1.4,
+    "inter_scanner_local": 5.1,
+    "inter_scanner_bridge": 4.4,
+    "inter_scanner_partners": [
+     "site1-achieva"
+    ],
+    "n_pipelines": 543
+   },
+   "good": {
+    "local_vs_bridge": 2.0,
+    "test_retest_local": 3.4,
+    "test_retest_bridge": 1.2,
+    "inter_scanner_local": 4.4,
+    "inter_scanner_bridge": 5.3,
+    "inter_scanner_partners": [
+     "site1-achieva"
+    ],
+    "n_pipelines": 55
+   }
+  },
+  {
+   "scanner": "site3-mr750w",
+   "model": "GE Discovery MR750w",
+   "echoes": 6,
+   "te": "5\u201330",
+   "voxel": "1 \u00d7 1 \u00d7 1",
+   "d8": "similar",
+   "why": "",
+   "subjects": [
+    "s003001"
+   ],
+   "all": {
+    "local_vs_bridge": 3.0,
+    "test_retest_local": 3.4,
+    "test_retest_bridge": 2.9,
+    "inter_scanner_local": 5.6,
+    "inter_scanner_bridge": 5.9,
+    "inter_scanner_partners": [
+     "site1-achieva",
+     "site3-mr750w",
+     "site3-prisma"
+    ],
+    "n_pipelines": 543
+   },
+   "good": {
+    "local_vs_bridge": 3.3,
+    "test_retest_local": 3.7,
+    "test_retest_bridge": 3.2,
+    "inter_scanner_local": 8.6,
+    "inter_scanner_bridge": 7.2,
+    "inter_scanner_partners": [
+     "site1-achieva",
+     "site3-mr750w",
+     "site3-prisma"
+    ],
+    "n_pipelines": 55
+   }
+  },
+  {
+   "scanner": "site3-prisma",
+   "model": "Siemens Prisma",
+   "echoes": 8,
+   "te": "3.56\u201334",
+   "voxel": "1 \u00d7 1 \u00d7 1",
+   "d8": "similar",
+   "why": "",
+   "subjects": [
+    "s003001"
+   ],
+   "all": {
+    "local_vs_bridge": 3.1,
+    "test_retest_local": 2.2,
+    "test_retest_bridge": 2.6,
+    "inter_scanner_local": 6.3,
+    "inter_scanner_bridge": 6.6,
+    "inter_scanner_partners": [
+     "site1-achieva",
+     "site3-mr750w"
+    ],
+    "n_pipelines": 543
+   },
+   "good": {
+    "local_vs_bridge": 3.9,
+    "test_retest_local": 1.9,
+    "test_retest_bridge": 2.5,
+    "inter_scanner_local": 10.6,
+    "inter_scanner_bridge": 11.0,
+    "inter_scanner_partners": [
+     "site1-achieva",
+     "site3-mr750w"
+    ],
+    "n_pipelines": 55
+   }
+  },
+  {
+   "scanner": "site1-achieva",
+   "model": "Philips Achieva dStream",
+   "echoes": 5,
+   "te": "5.5\u201329.5",
+   "voxel": "1 \u00d7 1 \u00d7 1",
+   "d8": "similar",
+   "why": "",
+   "subjects": [
+    "s002001",
+    "s003001",
+    "s004001",
+    "s005002",
+    "s006001"
+   ],
+   "all": {
+    "local_vs_bridge": 3.3,
+    "test_retest_local": 1.3,
+    "test_retest_bridge": 2.3,
+    "inter_scanner_local": 6.6,
+    "inter_scanner_bridge": 5.5,
+    "inter_scanner_partners": [
+     "site1-achieva",
+     "site2-cimax",
+     "site2-prisma",
+     "site2-skyra",
+     "site3-mr750w",
+     "site3-prisma",
+     "site4-skyra",
+     "site5-mr750",
+     "site5-prisma",
+     "site6-ingenia"
+    ],
+    "n_pipelines": 543
+   },
+   "good": {
+    "local_vs_bridge": 2.8,
+    "test_retest_local": 1.2,
+    "test_retest_bridge": 2.2,
+    "inter_scanner_local": 6.8,
+    "inter_scanner_bridge": 5.0,
+    "inter_scanner_partners": [
+     "site1-achieva",
+     "site2-cimax",
+     "site2-prisma",
+     "site2-skyra",
+     "site3-mr750w",
+     "site3-prisma",
+     "site4-skyra",
+     "site5-mr750",
+     "site5-prisma",
+     "site6-ingenia"
+    ],
+    "n_pipelines": 55
+   }
+  },
+  {
+   "scanner": "site1-elition",
+   "model": "Philips Ingenia Elition X",
+   "echoes": 5,
+   "te": "5.5\u201329.5",
+   "voxel": "1 \u00d7 1 \u00d7 1",
+   "d8": "similar",
+   "why": "",
+   "subjects": [
+    "s005001"
+   ],
+   "all": {
+    "local_vs_bridge": 3.5,
+    "test_retest_local": 1.7,
+    "test_retest_bridge": 4.9,
+    "inter_scanner_local": 7.7,
+    "inter_scanner_bridge": 5.4,
+    "inter_scanner_partners": [
+     "site1-elition",
+     "site5-mr750",
+     "site5-prisma"
+    ],
+    "n_pipelines": 543
+   },
+   "good": {
+    "local_vs_bridge": 3.5,
+    "test_retest_local": 1.7,
+    "test_retest_bridge": 5.6,
+    "inter_scanner_local": 7.2,
+    "inter_scanner_bridge": 5.1,
+    "inter_scanner_partners": [
+     "site1-elition",
+     "site5-mr750",
+     "site5-prisma"
+    ],
+    "n_pipelines": 55
+   }
+  },
+  {
+   "scanner": "site5-mr750",
+   "model": "GE Discovery MR750",
+   "echoes": 8,
+   "te": "4.12\u201336",
+   "voxel": "0.94 \u00d7 0.94 \u00d7 1",
+   "d8": "borderline",
+   "why": "0.94 mm in-plane, 8 echoes (0.88\u00d7 vol.)",
+   "subjects": [
+    "s005001",
+    "s005002"
+   ],
+   "all": {
+    "local_vs_bridge": 4.7,
+    "test_retest_local": 1.5,
+    "test_retest_bridge": 2.6,
+    "inter_scanner_local": 7.2,
+    "inter_scanner_bridge": 6.5,
+    "inter_scanner_partners": [
+     "site1-achieva",
+     "site1-elition",
+     "site5-mr750",
+     "site5-prisma"
+    ],
+    "n_pipelines": 543
+   },
+   "good": {
+    "local_vs_bridge": 4.1,
+    "test_retest_local": 1.6,
+    "test_retest_bridge": 2.7,
+    "inter_scanner_local": 6.9,
+    "inter_scanner_bridge": 6.8,
+    "inter_scanner_partners": [
+     "site1-achieva",
+     "site1-elition",
+     "site5-mr750",
+     "site5-prisma"
+    ],
+    "n_pipelines": 55
+   }
+  },
+  {
+   "scanner": "site4-skyra",
+   "model": "Siemens Skyra",
+   "echoes": 5,
+   "te": "5\u201329",
+   "voxel": "1 \u00d7 1 \u00d7 2",
+   "d8": "different",
+   "why": "2 mm slices (2\u00d7 vol.)",
+   "subjects": [
+    "s004001"
+   ],
+   "all": {
+    "local_vs_bridge": 5.7,
+    "test_retest_local": 2.6,
+    "test_retest_bridge": 3.3,
+    "inter_scanner_local": 8.6,
+    "inter_scanner_bridge": 10.5,
+    "inter_scanner_partners": [
+     "site1-achieva"
+    ],
+    "n_pipelines": 543
+   },
+   "good": {
+    "local_vs_bridge": 4.1,
+    "test_retest_local": 2.2,
+    "test_retest_bridge": 2.4,
+    "inter_scanner_local": 9.8,
+    "inter_scanner_bridge": 7.5,
+    "inter_scanner_partners": [
+     "site1-achieva"
+    ],
+    "n_pipelines": 55
+   }
+  },
+  {
+   "scanner": "site5-prisma",
+   "model": "Siemens Prisma Fit",
+   "echoes": 8,
+   "te": "6.28\u201334.7",
+   "voxel": "0.75 \u00d7 0.75 \u00d7 1",
+   "d8": "different",
+   "why": "0.75 mm in-plane, 8 echoes (0.56\u00d7 vol.)",
+   "subjects": [
+    "s005001",
+    "s005002"
+   ],
+   "all": {
+    "local_vs_bridge": 7.0,
+    "test_retest_local": 1.7,
+    "test_retest_bridge": 2.2,
+    "inter_scanner_local": 7.6,
+    "inter_scanner_bridge": 6.6,
+    "inter_scanner_partners": [
+     "site1-achieva",
+     "site1-elition",
+     "site5-mr750"
+    ],
+    "n_pipelines": 543
+   },
+   "good": {
+    "local_vs_bridge": 4.4,
+    "test_retest_local": 1.4,
+    "test_retest_bridge": 2.1,
+    "inter_scanner_local": 6.2,
+    "inter_scanner_bridge": 6.4,
+    "inter_scanner_partners": [
+     "site1-achieva",
+     "site1-elition",
+     "site5-mr750"
+    ],
+    "n_pipelines": 55
+   }
+  },
+  {
+   "scanner": "site2-skyra",
+   "model": "Siemens Skyra Fit",
+   "echoes": 1,
+   "te": "17",
+   "voxel": "0.8 \u00d7 0.8 \u00d7 0.8",
+   "d8": "different",
+   "why": "single echo, 0.8 mm (0.51\u00d7 vol.)",
+   "subjects": [
+    "s002001"
+   ],
+   "all": {
+    "local_vs_bridge": 9.4,
+    "test_retest_local": 2.6,
+    "test_retest_bridge": 2.1,
+    "inter_scanner_local": 4.3,
+    "inter_scanner_bridge": 2.6,
+    "inter_scanner_partners": [
+     "site1-achieva",
+     "site2-cimax",
+     "site2-prisma"
+    ],
+    "n_pipelines": 543
+   },
+   "good": {
+    "local_vs_bridge": 7.9,
+    "test_retest_local": 3.2,
+    "test_retest_bridge": 2.3,
+    "inter_scanner_local": 4.7,
+    "inter_scanner_bridge": 2.5,
+    "inter_scanner_partners": [
+     "site1-achieva",
+     "site2-cimax",
+     "site2-prisma"
+    ],
+    "n_pipelines": 55
+   }
+  },
+  {
+   "scanner": "site2-prisma",
+   "model": "Siemens Prisma Fit",
+   "echoes": 1,
+   "te": "17",
+   "voxel": "0.8 \u00d7 0.8 \u00d7 0.8",
+   "d8": "different",
+   "why": "single echo, 0.8 mm (0.51\u00d7 vol.)",
+   "subjects": [
+    "s002001"
+   ],
+   "all": {
+    "local_vs_bridge": 9.5,
+    "test_retest_local": 3.0,
+    "test_retest_bridge": 2.3,
+    "inter_scanner_local": 5.0,
+    "inter_scanner_bridge": 2.7,
+    "inter_scanner_partners": [
+     "site1-achieva",
+     "site2-cimax",
+     "site2-prisma",
+     "site2-skyra"
+    ],
+    "n_pipelines": 543
+   },
+   "good": {
+    "local_vs_bridge": 10.6,
+    "test_retest_local": 3.3,
+    "test_retest_bridge": 2.4,
+    "inter_scanner_local": 5.9,
+    "inter_scanner_bridge": 2.7,
+    "inter_scanner_partners": [
+     "site1-achieva",
+     "site2-cimax",
+     "site2-prisma",
+     "site2-skyra"
+    ],
+    "n_pipelines": 55
+   }
+  },
+  {
+   "scanner": "site2-cimax",
+   "model": "Siemens Cima.X",
+   "echoes": 1,
+   "te": "17",
+   "voxel": "0.8 \u00d7 0.8 \u00d7 0.8",
+   "d8": "different",
+   "why": "single echo, 0.8 mm (0.51\u00d7 vol.)",
+   "subjects": [
+    "s002001"
+   ],
+   "all": {
+    "local_vs_bridge": 9.9,
+    "test_retest_local": 3.7,
+    "test_retest_bridge": 2.6,
+    "inter_scanner_local": 4.9,
+    "inter_scanner_bridge": 3.0,
+    "inter_scanner_partners": [
+     "site1-achieva",
+     "site2-cimax",
+     "site2-prisma",
+     "site2-skyra"
+    ],
+    "n_pipelines": 543
+   },
+   "good": {
+    "local_vs_bridge": 8.1,
+    "test_retest_local": 2.7,
+    "test_retest_bridge": 2.1,
+    "inter_scanner_local": 4.8,
+    "inter_scanner_bridge": 3.0,
+    "inter_scanner_partners": [
+     "site1-achieva",
+     "site2-cimax",
+     "site2-prisma",
+     "site2-skyra"
+    ],
+    "n_pipelines": 55
+   }
+  }
+ ],
+ "types_checked": {
+  "single_echo": {
+   "all": 9.9,
+   "good": 8.3
+  },
+  "aniso": {
+   "all": 5.7,
+   "good": 4.1
+  },
+  "highres": {
+   "all": 7.0,
+   "good": 4.4
+  },
+  "borderline": {
+   "all": 4.7,
+   "good": 4.1
+  },
+  "similar": {
+   "all": 3.3,
+   "good": 2.9
+  }
+ }
+}

@@ -1,0 +1,4 @@
+,n,tr_bridge,tr_local,is_bridge,is_local,allpairs_matched_bridge,allpairs_matched_local,allpairs_share_bridge_lower,diff_bridge,diff_local,diff_share_bridge_lower,diff_noS2_bridge,diff_noS2_local,diff_noS2_share_bridge_lower
+qc6,6,1.88,1.568,3.371,4.068,3.371,4.068,0.6667,3.244,4.368,0.6667,6.113,5.537,0.3333
+top10,54,2.13,1.708,4.25,6.239,4.171,6.239,0.8519,3.487,5.898,0.9259,6.453,6.025,0.4074
+all,996,2.279,1.807,5.259,7.21,5.285,7.21,0.7259,4.503,7.202,0.7741,8.254,9.006,0.5151

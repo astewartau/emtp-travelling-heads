@@ -1,0 +1,7 @@
+pipeline,xsim,xsim_rank_of_537,in_top10,tr_bridge,tr_local,is_bridge,is_local,local_vs_bridge,diff_bridge,diff_local,diff_noS2_bridge,diff_noS2_local,allpairs_bridge,allpairs_local
+romeo-qsmrs+vsharp-qsmrs+ilsqr-qsmrs,0.319,45,True,1.834,1.156,3.953,2.964,2.458,4.004,3.49,7.795,5.249,3.953,2.964
+laplacian-qsmrs+vsharp-qsmrs+ilsqr-qsmrs,0.2691,211,False,1.927,1.284,3.141,2.944,2.784,3.106,2.9,6.539,4.565,3.141,2.944
+laplacian-qsmrs+vsharp-qsmrs+star-qsmrs,0.2354,350,False,1.619,1.508,2.425,3.349,3.506,2.552,3.866,5.687,2.36,2.425,3.349
+romeo-qsmrs+pdf-qsmrs+medi-qsmrs,0.3819,1,True,1.817,1.628,3.063,6.873,3.114,2.919,5.702,4.9,7.268,3.063,6.873
+romeo-qsmrs+pdf-qsmrs+rts-qsmrs,0.2925,109,False,2.418,1.77,6.324,8.407,5.991,5.045,9.416,7.337,5.826,6.324,8.407
+romeo-qsmrs+tgv-qsmrs,0.2721,197,False,1.972,1.634,3.6,4.787,3.302,3.382,4.871,5.001,7.335,3.6,4.787

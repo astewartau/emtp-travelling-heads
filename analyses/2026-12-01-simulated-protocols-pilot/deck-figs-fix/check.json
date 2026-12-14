@@ -1,0 +1,102 @@
+{
+ "sim2mm": {
+  "n": 61,
+  "share": 70,
+  "med_b": 4.6,
+  "med_s": 6.5
+ },
+ "clipped_simse17": 5,
+ "simse17": {
+  "n": 61,
+  "share": 69,
+  "med_b": 4.6,
+  "med_s": 5.0
+ },
+ "simukb": {
+  "n": 61,
+  "share": 75,
+  "med_b": 4.6,
+  "med_s": 8.1
+ },
+ "simde": {
+  "n": 61,
+  "share": 43,
+  "med_b": 4.6,
+  "med_s": 4.4
+ },
+ "fig2_sim2mm": {
+  "clipped": 0,
+  "n": 153,
+  "med_b": 3.1,
+  "med_s": 6.8
+ },
+ "fig2_simse17": {
+  "clipped": 0,
+  "n": 153,
+  "med_b": 3.1,
+  "med_s": 3.3
+ },
+ "fig2_simukb": {
+  "clipped": 3,
+  "n": 153,
+  "med_b": 3.1,
+  "med_s": 6.3
+ },
+ "fig2_simde": {
+  "clipped": 0,
+  "n": 153,
+  "med_b": 3.1,
+  "med_s": 2.6
+ },
+ "fig3_bridge": {
+  "a": 0.9723,
+  "n_roi": 20
+ },
+ "fig3_simukb": {
+  "a": 0.9399,
+  "n_roi": 18
+ },
+ "fig3_pair": {
+  "subject": "s002001",
+  "scanners": [
+   "site1",
+   "site2"
+  ],
+  "runs": [
+   2,
+   1
+  ]
+ },
+ "fig4_sim2mm": [
+  69,
+  70,
+  72,
+  66,
+  72,
+  69
+ ],
+ "fig4_simse17": [
+  85,
+  75,
+  69,
+  61,
+  66,
+  69
+ ],
+ "fig4_simukb": [
+  82,
+  70,
+  75,
+  72,
+  80,
+  77
+ ],
+ "fig4_simde": [
+  57,
+  57,
+  51,
+  33,
+  48,
+  52
+ ]
+}

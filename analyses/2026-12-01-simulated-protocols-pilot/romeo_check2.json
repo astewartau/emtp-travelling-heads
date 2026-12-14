@@ -1,0 +1,92 @@
+[
+ {
+  "pair": "prisma run1",
+  "simse17: romeo_vs_lap": 0.932,
+  "local1mm: romeo_vs_lap": 0.993,
+  "local: romeo_vs_lap": 1.037,
+  "romeo-qsmrs: simse17_vs_reallocal": 0.968,
+  "romeo-qsmrs: simse17_vs_local1mm": 1.026,
+  "laplacian-qsmrs: simse17_vs_reallocal": 1.092,
+  "laplacian-qsmrs: simse17_vs_local1mm": 1.107
+ },
+ {
+  "pair": "prisma run2",
+  "simse17: romeo_vs_lap": 0.921,
+  "local1mm: romeo_vs_lap": 1.023,
+  "local: romeo_vs_lap": 1.021,
+  "romeo-qsmrs: simse17_vs_reallocal": 1.004,
+  "romeo-qsmrs: simse17_vs_local1mm": 1.01,
+  "laplacian-qsmrs: simse17_vs_reallocal": 1.115,
+  "laplacian-qsmrs: simse17_vs_local1mm": 1.124
+ },
+ {
+  "pair": "prisma run3",
+  "simse17: romeo_vs_lap": 0.832,
+  "local1mm: romeo_vs_lap": 1.043,
+  "local: romeo_vs_lap": 0.999,
+  "romeo-qsmrs: simse17_vs_reallocal": 0.867,
+  "romeo-qsmrs: simse17_vs_local1mm": 0.885,
+  "laplacian-qsmrs: simse17_vs_reallocal": 1.042,
+  "laplacian-qsmrs: simse17_vs_local1mm": 1.112
+ },
+ {
+  "pair": "cimax run1",
+  "simse17: romeo_vs_lap": 0.926,
+  "local1mm: romeo_vs_lap": 1.01,
+  "local: romeo_vs_lap": 0.958,
+  "romeo-qsmrs: simse17_vs_reallocal": 0.832,
+  "romeo-qsmrs: simse17_vs_local1mm": 0.796,
+  "laplacian-qsmrs: simse17_vs_reallocal": 0.861,
+  "laplacian-qsmrs: simse17_vs_local1mm": 0.874
+ },
+ {
+  "pair": "cimax run2",
+  "simse17: romeo_vs_lap": 0.84,
+  "local1mm: romeo_vs_lap": 0.955,
+  "local: romeo_vs_lap": 0.944,
+  "romeo-qsmrs: simse17_vs_reallocal": 0.921,
+  "romeo-qsmrs: simse17_vs_local1mm": 0.918,
+  "laplacian-qsmrs: simse17_vs_reallocal": 1.03,
+  "laplacian-qsmrs: simse17_vs_local1mm": 1.042
+ },
+ {
+  "pair": "cimax run3",
+  "simse17: romeo_vs_lap": 0.918,
+  "local1mm: romeo_vs_lap": 0.984,
+  "local: romeo_vs_lap": 0.874,
+  "romeo-qsmrs: simse17_vs_reallocal": 0.97,
+  "romeo-qsmrs: simse17_vs_local1mm": 0.89,
+  "laplacian-qsmrs: simse17_vs_reallocal": 0.923,
+  "laplacian-qsmrs: simse17_vs_local1mm": 0.957
+ },
+ {
+  "pair": "skyra run1",
+  "simse17: romeo_vs_lap": 0.681,
+  "local1mm: romeo_vs_lap": 0.989,
+  "local: romeo_vs_lap": 0.865,
+  "romeo-qsmrs: simse17_vs_reallocal": 0.757,
+  "romeo-qsmrs: simse17_vs_local1mm": 0.671,
+  "laplacian-qsmrs: simse17_vs_reallocal": 0.933,
+  "laplacian-qsmrs: simse17_vs_local1mm": 0.973
+ },
+ {
+  "pair": "skyra run2",
+  "simse17: romeo_vs_lap": 0.934,
+  "local1mm: romeo_vs_lap": 0.983,
+  "local: romeo_vs_lap": 0.927,
+  "romeo-qsmrs: simse17_vs_reallocal": 1.023,
+  "romeo-qsmrs: simse17_vs_local1mm": 1.011,
+  "laplacian-qsmrs: simse17_vs_reallocal": 1.014,
+  "laplacian-qsmrs: simse17_vs_local1mm": 1.066
+ },
+ {
+  "pair": "skyra run3",
+  "simse17: romeo_vs_lap": 0.797,
+  "local1mm: romeo_vs_lap": 1.002,
+  "local: romeo_vs_lap": 1.034,
+  "romeo-qsmrs: simse17_vs_reallocal": 0.668,
+  "romeo-qsmrs: simse17_vs_local1mm": 0.698,
+  "laplacian-qsmrs: simse17_vs_reallocal": 0.88,
+  "laplacian-qsmrs: simse17_vs_local1mm": 0.889
+ }
+]

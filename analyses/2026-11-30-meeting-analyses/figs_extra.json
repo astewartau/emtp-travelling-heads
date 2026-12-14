@@ -1,0 +1,56 @@
+{
+ "pipeline_count": {
+  "old": 638,
+  "new": 1356,
+  "kept": 521,
+  "dropped": 117,
+  "added": {
+   "fieldmap": 9,
+   "inv_settings": 80,
+   "inv_new": 20,
+   "bfr_erode": 360,
+   "bfr_rim": 120,
+   "bfr_settings": 240,
+   "combined": 6
+  },
+  "n_options": {
+   "10 Nov": {
+    "fieldmap": 2,
+    "bfr": 11,
+    "inv": 30,
+    "other": 14
+   },
+   "now": {
+    "fieldmap": 4,
+    "bfr": 22,
+    "inv": 32,
+    "other": 23
+   }
+  }
+ },
+ "first_run": {
+  "odd": {
+   "bridge": {
+    "run 1": 11,
+    "run 2": 4,
+    "run 3": 2
+   },
+   "local": {
+    "run 1": 6,
+    "run 2": 7,
+    "run 3": 4
+   }
+  },
+  "sessions": 17,
+  "p_bridge": 0.008,
+  "p_local": 0.52,
+  "by_run_pair": {
+   "bridge run 1\u2013run 2": 2.6,
+   "bridge run 1\u2013run 3": 2.5,
+   "bridge run 2\u2013run 3": 2.0,
+   "local run 1\u2013run 2": 2.0,
+   "local run 1\u2013run 3": 1.7,
+   "local run 2\u2013run 3": 1.9
+  }
+ }
+}

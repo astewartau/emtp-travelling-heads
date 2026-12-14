@@ -1,0 +1,4 @@
+contrast,scanner,n_echoes,te_first_ms,te_last_ms,delta_te_ms,tr_ms,flip_angle_deg,voxel_x_mm,voxel_y_mm,voxel_z_mm,mt_pulse,acq_min,source
+T1w,site2-prisma,,,,,,,,,,,,
+PDw,site2-prisma,,,,,,,,,,,,
+MTw,site2-prisma,,,,,,,,,,,,

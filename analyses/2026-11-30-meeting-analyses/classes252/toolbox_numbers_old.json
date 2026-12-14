@@ -1,0 +1,730 @@
+{
+ "toolbox6": {
+  "n": 6,
+  "headline": {
+   "inter_scanner": 4.2,
+   "inter_scanner_bridge": 4.8,
+   "inter_scanner_local": 4.9,
+   "test_retest": 1.8,
+   "vs_bridge": 3.3,
+   "n_pipelines": 6
+  },
+  "test_retest": {
+   "bridge": {
+    "median_dev": 1.9,
+    "median_dev_without_run1": 1.7,
+    "sd_lna_symmetrised": 2.8,
+    "mean_a_minus_1": 0.2
+   },
+   "local": {
+    "median_dev": 1.8,
+    "median_dev_without_run1": 1.6,
+    "sd_lna_symmetrised": 2.8,
+    "mean_a_minus_1": 0.5
+   }
+  },
+  "vendor": {
+   "GE vs Philips": {
+    "scanner_pairs": 3,
+    "subjects": 3,
+    "bridge": 5.6,
+    "local": 5.1,
+    "bridge_top10": 5.6,
+    "local_top10": 5.1
+   },
+   "GE vs Siemens, same site": {
+    "scanner_pairs": 2,
+    "subjects": 3,
+    "bridge": 5.4,
+    "local": 6.1,
+    "bridge_top10": 5.4,
+    "local_top10": 6.1
+   },
+   "Philips vs Philips": {
+    "scanner_pairs": 1,
+    "subjects": 1,
+    "bridge": 3.0,
+    "local": 6.2,
+    "bridge_top10": 3.0,
+    "local_top10": 6.2
+   },
+   "Philips vs Siemens": {
+    "scanner_pairs": 7,
+    "subjects": 5,
+    "bridge": 5.2,
+    "local": 5.4,
+    "bridge_top10": 5.2,
+    "local_top10": 5.4
+   },
+   "Siemens vs Siemens, same site": {
+    "scanner_pairs": 3,
+    "subjects": 1,
+    "bridge": 2.4,
+    "local": 2.9,
+    "bridge_top10": 2.4,
+    "local_top10": 2.9
+   },
+   "test_retest_by_vendor": {
+    "Philips": {
+     "bridge": 1.8,
+     "local": 1.2,
+     "all": 1.4,
+     "all_top10": 1.4,
+     "scanners": 3
+    },
+    "Siemens": {
+     "bridge": 1.9,
+     "local": 2.1,
+     "all": 2.0,
+     "all_top10": 2.0,
+     "scanners": 6
+    },
+    "GE": {
+     "bridge": 2.2,
+     "local": 2.3,
+     "all": 2.2,
+     "all_top10": 2.2,
+     "scanners": 2
+    }
+   }
+  },
+  "differing": {
+   "all": {
+    "different": {
+     "bridge": 5.1,
+     "local": 4.6,
+     "bridge_lower": 67,
+     "scanner_pairs": 10,
+     "subjects": 4
+    },
+    "similar": {
+     "bridge": 4.4,
+     "local": 4.7,
+     "bridge_lower": 33,
+     "scanner_pairs": 4,
+     "subjects": 2
+    },
+    "all_pairs": {
+     "bridge": 4.8,
+     "local": 4.9,
+     "bridge_lower": 67,
+     "scanner_pairs": 16,
+     "subjects": 6
+    },
+    "all_pairs_without_s002001": {
+     "bridge": 5.1,
+     "local": 6.2,
+     "bridge_lower": 33,
+     "scanner_pairs": 10,
+     "subjects": 5
+    },
+    "different_without_s002001": {
+     "bridge": 7.4,
+     "local": 6.2,
+     "bridge_lower": 33,
+     "scanner_pairs": 4,
+     "subjects": 3
+    },
+    "different_without_s004001": {
+     "bridge": 5.0,
+     "local": 4.5,
+     "bridge_lower": 67,
+     "scanner_pairs": 9,
+     "subjects": 3
+    },
+    "different_without_s005001": {
+     "bridge": 4.3,
+     "local": 4.2,
+     "bridge_lower": 67,
+     "scanner_pairs": 9,
+     "subjects": 3
+    },
+    "different_without_s005002": {
+     "bridge": 4.6,
+     "local": 4.3,
+     "bridge_lower": 67,
+     "scanner_pairs": 9,
+     "subjects": 3
+    },
+    "local_vs_bridge_different": {
+     "dev": 5.8,
+     "floor": 2.1,
+     "median_a": 1.007
+    },
+    "local_vs_bridge_site2": {
+     "dev": 7.5,
+     "floor": 2.1
+    },
+    "test_retest_site2": {
+     "bridge": 2.2,
+     "local": 1.6
+    }
+   },
+   "top10": {
+    "different": {
+     "bridge": 5.1,
+     "local": 4.6,
+     "bridge_lower": 67,
+     "scanner_pairs": 10,
+     "subjects": 4
+    },
+    "similar": {
+     "bridge": 4.4,
+     "local": 4.7,
+     "bridge_lower": 33,
+     "scanner_pairs": 4,
+     "subjects": 2
+    },
+    "all_pairs": {
+     "bridge": 4.8,
+     "local": 4.9,
+     "bridge_lower": 67,
+     "scanner_pairs": 16,
+     "subjects": 6
+    },
+    "all_pairs_without_s002001": {
+     "bridge": 5.1,
+     "local": 6.2,
+     "bridge_lower": 33,
+     "scanner_pairs": 10,
+     "subjects": 5
+    },
+    "different_without_s002001": {
+     "bridge": 7.4,
+     "local": 6.2,
+     "bridge_lower": 33,
+     "scanner_pairs": 4,
+     "subjects": 3
+    },
+    "different_without_s004001": {
+     "bridge": 5.0,
+     "local": 4.5,
+     "bridge_lower": 67,
+     "scanner_pairs": 9,
+     "subjects": 3
+    },
+    "different_without_s005001": {
+     "bridge": 4.3,
+     "local": 4.2,
+     "bridge_lower": 67,
+     "scanner_pairs": 9,
+     "subjects": 3
+    },
+    "different_without_s005002": {
+     "bridge": 4.6,
+     "local": 4.3,
+     "bridge_lower": 67,
+     "scanner_pairs": 9,
+     "subjects": 3
+    },
+    "local_vs_bridge_different": {
+     "dev": 5.8,
+     "floor": 2.1,
+     "median_a": 1.007
+    },
+    "local_vs_bridge_site2": {
+     "dev": 7.5,
+     "floor": 2.1
+    },
+    "test_retest_site2": {
+     "bridge": 2.2,
+     "local": 1.6
+    }
+   }
+  }
+ },
+ "good": {
+  "n": 55,
+  "headline": {
+   "inter_scanner": 5.0,
+   "inter_scanner_bridge": 4.7,
+   "inter_scanner_local": 5.9,
+   "test_retest": 1.9,
+   "vs_bridge": 3.8,
+   "n_pipelines": 55
+  },
+  "test_retest": {
+   "bridge": {
+    "median_dev": 2.2,
+    "median_dev_without_run1": 1.7,
+    "sd_lna_symmetrised": 3.3,
+    "mean_a_minus_1": 0.1
+   },
+   "local": {
+    "median_dev": 1.6,
+    "median_dev_without_run1": 1.7,
+    "sd_lna_symmetrised": 2.8,
+    "mean_a_minus_1": 0.2
+   }
+  },
+  "vendor": {
+   "GE vs Philips": {
+    "scanner_pairs": 3,
+    "subjects": 3,
+    "bridge": 5.2,
+    "local": 5.7,
+    "bridge_top10": 5.2,
+    "local_top10": 5.7
+   },
+   "GE vs Siemens, same site": {
+    "scanner_pairs": 2,
+    "subjects": 3,
+    "bridge": 7.0,
+    "local": 6.2,
+    "bridge_top10": 7.0,
+    "local_top10": 6.2
+   },
+   "Philips vs Philips": {
+    "scanner_pairs": 1,
+    "subjects": 1,
+    "bridge": 5.3,
+    "local": 4.4,
+    "bridge_top10": 5.3,
+    "local_top10": 4.4
+   },
+   "Philips vs Siemens": {
+    "scanner_pairs": 7,
+    "subjects": 5,
+    "bridge": 5.2,
+    "local": 7.0,
+    "bridge_top10": 5.2,
+    "local_top10": 7.0
+   },
+   "Siemens vs Siemens, same site": {
+    "scanner_pairs": 3,
+    "subjects": 1,
+    "bridge": 2.2,
+    "local": 4.2,
+    "bridge_top10": 2.2,
+    "local_top10": 4.2
+   },
+   "test_retest_by_vendor": {
+    "Philips": {
+     "bridge": 2.2,
+     "local": 1.4,
+     "all": 1.7,
+     "all_top10": 1.7,
+     "scanners": 3
+    },
+    "Siemens": {
+     "bridge": 2.0,
+     "local": 2.0,
+     "all": 1.9,
+     "all_top10": 1.9,
+     "scanners": 6
+    },
+    "GE": {
+     "bridge": 2.6,
+     "local": 1.7,
+     "all": 2.3,
+     "all_top10": 2.3,
+     "scanners": 2
+    }
+   }
+  },
+  "differing": {
+   "all": {
+    "different": {
+     "bridge": 3.8,
+     "local": 5.3,
+     "bridge_lower": 85,
+     "scanner_pairs": 10,
+     "subjects": 4
+    },
+    "similar": {
+     "bridge": 7.1,
+     "local": 9.5,
+     "bridge_lower": 47,
+     "scanner_pairs": 4,
+     "subjects": 2
+    },
+    "all_pairs": {
+     "bridge": 4.7,
+     "local": 5.9,
+     "bridge_lower": 80,
+     "scanner_pairs": 16,
+     "subjects": 6
+    },
+    "all_pairs_without_s002001": {
+     "bridge": 6.2,
+     "local": 6.1,
+     "bridge_lower": 56,
+     "scanner_pairs": 10,
+     "subjects": 5
+    },
+    "different_without_s002001": {
+     "bridge": 6.0,
+     "local": 6.3,
+     "bridge_lower": 45,
+     "scanner_pairs": 4,
+     "subjects": 3
+    },
+    "different_without_s004001": {
+     "bridge": 3.7,
+     "local": 5.5,
+     "bridge_lower": 82,
+     "scanner_pairs": 9,
+     "subjects": 3
+    },
+    "different_without_s005001": {
+     "bridge": 3.4,
+     "local": 5.2,
+     "bridge_lower": 85,
+     "scanner_pairs": 9,
+     "subjects": 3
+    },
+    "different_without_s005002": {
+     "bridge": 3.7,
+     "local": 5.9,
+     "bridge_lower": 85,
+     "scanner_pairs": 9,
+     "subjects": 3
+    },
+    "local_vs_bridge_different": {
+     "dev": 6.7,
+     "floor": 2.0,
+     "median_a": 1.006
+    },
+    "local_vs_bridge_site2": {
+     "dev": 8.3,
+     "floor": 2.2
+    },
+    "test_retest_site2": {
+     "bridge": 2.1,
+     "local": 2.5
+    }
+   },
+   "top10": {
+    "different": {
+     "bridge": 3.8,
+     "local": 5.3,
+     "bridge_lower": 85,
+     "scanner_pairs": 10,
+     "subjects": 4
+    },
+    "similar": {
+     "bridge": 7.1,
+     "local": 9.5,
+     "bridge_lower": 47,
+     "scanner_pairs": 4,
+     "subjects": 2
+    },
+    "all_pairs": {
+     "bridge": 4.7,
+     "local": 5.9,
+     "bridge_lower": 80,
+     "scanner_pairs": 16,
+     "subjects": 6
+    },
+    "all_pairs_without_s002001": {
+     "bridge": 6.2,
+     "local": 6.1,
+     "bridge_lower": 56,
+     "scanner_pairs": 10,
+     "subjects": 5
+    },
+    "different_without_s002001": {
+     "bridge": 6.0,
+     "local": 6.3,
+     "bridge_lower": 45,
+     "scanner_pairs": 4,
+     "subjects": 3
+    },
+    "different_without_s004001": {
+     "bridge": 3.7,
+     "local": 5.5,
+     "bridge_lower": 82,
+     "scanner_pairs": 9,
+     "subjects": 3
+    },
+    "different_without_s005001": {
+     "bridge": 3.4,
+     "local": 5.2,
+     "bridge_lower": 85,
+     "scanner_pairs": 9,
+     "subjects": 3
+    },
+    "different_without_s005002": {
+     "bridge": 3.7,
+     "local": 5.9,
+     "bridge_lower": 85,
+     "scanner_pairs": 9,
+     "subjects": 3
+    },
+    "local_vs_bridge_different": {
+     "dev": 6.7,
+     "floor": 2.0,
+     "median_a": 1.006
+    },
+    "local_vs_bridge_site2": {
+     "dev": 8.3,
+     "floor": 2.2
+    },
+    "test_retest_site2": {
+     "bridge": 2.1,
+     "local": 2.5
+    }
+   }
+  }
+ },
+ "all": {
+  "n": 543,
+  "headline": {
+   "inter_scanner": 5.2,
+   "inter_scanner_bridge": 4.8,
+   "inter_scanner_local": 6.1,
+   "test_retest": 2.0,
+   "vs_bridge": 4.4,
+   "n_pipelines": 543
+  },
+  "test_retest": {
+   "bridge": {
+    "median_dev": 2.3,
+    "median_dev_without_run1": 1.8,
+    "sd_lna_symmetrised": 3.4,
+    "mean_a_minus_1": -0.1
+   },
+   "local": {
+    "median_dev": 1.7,
+    "median_dev_without_run1": 1.8,
+    "sd_lna_symmetrised": 2.9,
+    "mean_a_minus_1": 0.2
+   }
+  },
+  "vendor": {
+   "GE vs Philips": {
+    "scanner_pairs": 3,
+    "subjects": 3,
+    "bridge": 6.4,
+    "local": 5.3,
+    "bridge_top10": 6.4,
+    "local_top10": 5.3
+   },
+   "GE vs Siemens, same site": {
+    "scanner_pairs": 2,
+    "subjects": 3,
+    "bridge": 5.3,
+    "local": 6.2,
+    "bridge_top10": 5.3,
+    "local_top10": 6.2
+   },
+   "Philips vs Philips": {
+    "scanner_pairs": 1,
+    "subjects": 1,
+    "bridge": 4.4,
+    "local": 5.1,
+    "bridge_top10": 4.4,
+    "local_top10": 5.1
+   },
+   "Philips vs Siemens": {
+    "scanner_pairs": 7,
+    "subjects": 5,
+    "bridge": 5.6,
+    "local": 7.6,
+    "bridge_top10": 5.6,
+    "local_top10": 7.6
+   },
+   "Siemens vs Siemens, same site": {
+    "scanner_pairs": 3,
+    "subjects": 1,
+    "bridge": 2.2,
+    "local": 3.7,
+    "bridge_top10": 2.2,
+    "local_top10": 3.7
+   },
+   "test_retest_by_vendor": {
+    "Philips": {
+     "bridge": 2.3,
+     "local": 1.4,
+     "all": 1.7,
+     "all_top10": 1.7,
+     "scanners": 3
+    },
+    "Siemens": {
+     "bridge": 2.2,
+     "local": 2.1,
+     "all": 2.1,
+     "all_top10": 2.1,
+     "scanners": 6
+    },
+    "GE": {
+     "bridge": 2.5,
+     "local": 1.9,
+     "all": 2.2,
+     "all_top10": 2.2,
+     "scanners": 2
+    }
+   }
+  },
+  "differing": {
+   "all": {
+    "different": {
+     "bridge": 4.2,
+     "local": 6.2,
+     "bridge_lower": 78,
+     "scanner_pairs": 10,
+     "subjects": 4
+    },
+    "similar": {
+     "bridge": 5.6,
+     "local": 5.7,
+     "bridge_lower": 50,
+     "scanner_pairs": 4,
+     "subjects": 2
+    },
+    "all_pairs": {
+     "bridge": 4.8,
+     "local": 6.1,
+     "bridge_lower": 74,
+     "scanner_pairs": 16,
+     "subjects": 6
+    },
+    "all_pairs_without_s002001": {
+     "bridge": 6.3,
+     "local": 6.3,
+     "bridge_lower": 48,
+     "scanner_pairs": 10,
+     "subjects": 5
+    },
+    "different_without_s002001": {
+     "bridge": 7.4,
+     "local": 7.5,
+     "bridge_lower": 49,
+     "scanner_pairs": 4,
+     "subjects": 3
+    },
+    "different_without_s004001": {
+     "bridge": 3.9,
+     "local": 6.4,
+     "bridge_lower": 81,
+     "scanner_pairs": 9,
+     "subjects": 3
+    },
+    "different_without_s005001": {
+     "bridge": 3.8,
+     "local": 6.3,
+     "bridge_lower": 81,
+     "scanner_pairs": 9,
+     "subjects": 3
+    },
+    "different_without_s005002": {
+     "bridge": 4.0,
+     "local": 6.3,
+     "bridge_lower": 79,
+     "scanner_pairs": 9,
+     "subjects": 3
+    },
+    "local_vs_bridge_different": {
+     "dev": 8.9,
+     "floor": 2.2,
+     "median_a": 0.994
+    },
+    "local_vs_bridge_site2": {
+     "dev": 9.9,
+     "floor": 2.3
+    },
+    "test_retest_site2": {
+     "bridge": 2.1,
+     "local": 2.5
+    }
+   },
+   "top10": {
+    "different": {
+     "bridge": 4.2,
+     "local": 6.2,
+     "bridge_lower": 78,
+     "scanner_pairs": 10,
+     "subjects": 4
+    },
+    "similar": {
+     "bridge": 5.6,
+     "local": 5.7,
+     "bridge_lower": 50,
+     "scanner_pairs": 4,
+     "subjects": 2
+    },
+    "all_pairs": {
+     "bridge": 4.8,
+     "local": 6.1,
+     "bridge_lower": 74,
+     "scanner_pairs": 16,
+     "subjects": 6
+    },
+    "all_pairs_without_s002001": {
+     "bridge": 6.3,
+     "local": 6.3,
+     "bridge_lower": 48,
+     "scanner_pairs": 10,
+     "subjects": 5
+    },
+    "different_without_s002001": {
+     "bridge": 7.4,
+     "local": 7.5,
+     "bridge_lower": 49,
+     "scanner_pairs": 4,
+     "subjects": 3
+    },
+    "different_without_s004001": {
+     "bridge": 3.9,
+     "local": 6.4,
+     "bridge_lower": 81,
+     "scanner_pairs": 9,
+     "subjects": 3
+    },
+    "different_without_s005001": {
+     "bridge": 3.8,
+     "local": 6.3,
+     "bridge_lower": 81,
+     "scanner_pairs": 9,
+     "subjects": 3
+    },
+    "different_without_s005002": {
+     "bridge": 4.0,
+     "local": 6.3,
+     "bridge_lower": 79,
+     "scanner_pairs": 9,
+     "subjects": 3
+    },
+    "local_vs_bridge_different": {
+     "dev": 8.9,
+     "floor": 2.2,
+     "median_a": 0.994
+    },
+    "local_vs_bridge_site2": {
+     "dev": 9.9,
+     "floor": 2.3
+    },
+    "test_retest_site2": {
+     "bridge": 2.1,
+     "local": 2.5
+    }
+   }
+  }
+ },
+ "site2_fail": {
+  "toolbox6": {
+   "n": 0,
+   "max_a_min": null,
+   "max_a_max": null,
+   "n_abs_dev_over_20": 0
+  },
+  "good": {
+   "n": 15,
+   "max_a_min": 1.24,
+   "max_a_max": 1.94,
+   "n_abs_dev_over_20": 20
+  }
+ },
+ "toolbox_members": {
+  "MEDI toolbox": "fit-ppm-complex-qsmrs.parity+pdf-qsmrs+medi-qsmrs",
+  "STI Suite iLSQR": "laplacian-qsmrs.sti+vsharp-qsmrs+ilsqr-qsmrs",
+  "STI Suite STAR-QSM": "laplacian-qsmrs.sti+vsharp-qsmrs+star-qsmrs",
+  "QSMART": "laplacian-qsmrs.qsmart+qsmart-qsmrs.parity",
+  "HEIDI": "romeo-qsmrs+vsharp-qsmrs+heidi-qsmrs.parity",
+  "UK Biobank": "ukb-qsm",
+  "MEDI toolbox, PDF 300 it.": "fit-ppm-complex-qsmrs.parity+pdf-qsmrs.parity+medi-qsmrs",
+  "STI STAR-QSM, script": "laplacian-qsmrs.sti+vsharp-qsmrs+star-qsmrs.sti",
+  "HEIDI, double": "romeo-qsmrs+vsharp-qsmrs+heidi-qsmrs",
+  "QSMART, base": "laplacian-qsmrs.qsmart+qsmart-qsmrs"
+ }
+}

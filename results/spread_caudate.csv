@@ -1,6 +1,6 @@
 ,bridge,local,both
-rescan,1.65,1.23,1.47
-protocol,,,2.51
-scanner,3.9,4.67,4.19
-pipeline,19.14,19.86,19.4
-between_subjects,13.7,12.9,13.32
+rescan,1.9,1.29,1.62
+protocol,,,2.81
+scanner,3.24,4.03,3.54
+pipeline,14.96,15.12,15.04
+between_subjects,14.81,13.09,14.12

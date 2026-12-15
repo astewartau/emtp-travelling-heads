@@ -2,7 +2,7 @@ import json, sys, statistics as st, collections, math
 sys.path.insert(0, '$HOME/code/QSM-CI/scripts')
 from repro_format import read_columns
 from pathlib import Path
-p = Path('$HOME/work/scratch-large/emtp-updateB/repro.json')
+p = Path('$HOME/work/projects/emtp/work/2026-11-20-emtp-updateB/repro.json')
 d = json.loads(p.read_text()); cols = read_columns(p, d['fits'], ['slope'])['slope']
 P = d['pipelines']; pairs = d['pairs']; n = len(pairs); idx = {q: i for i, q in enumerate(P)}
 DIPS = ['rts-qsmrs', 'tv-qsmrs', 'star-qsmrs', 'lsqr-qsmrs', 'tkd-qsmrs', 'nltv-qsmrs', 'tikhonov-qsmrs', 'ilsqr-qsmrs']

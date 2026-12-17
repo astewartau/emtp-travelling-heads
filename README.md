@@ -14,6 +14,7 @@ Subject IDs are pseudonymised (`s002001`–`s006001`).
 | `data/acquisitions.csv` | Acquisition → subject, scanner, protocol, run |
 | `data/pipelines.csv` | Pipeline → steps and methods, QSM Challenge 2.0 scores |
 | `data/regional_chi.csv.gz` | Per pipeline, acquisition and SynthSeg label: voxel count and mean/median/SD χ (ppm, relative to the whole-brain mean). How it was extracted: `extraction/README.md` |
+| `data/excluded_maps.csv` | Reconstructions left out as method failures (decision D14) |
 | `data/protocols.csv` | Acquisition parameters per acquisition, from the raw sidecars (`scripts/extract_protocols.py`) |
 | `data/head_pose.csv` | Head pose per acquisition from rigid registration: motion within the session and repositioning between sessions (`scripts/head_pose.py`) |
 | `data/b0_drift.csv` | Field drift between runs of a protocol within a session, from the multi-echo phase (`scripts/b0_drift.py`) |

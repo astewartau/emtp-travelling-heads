@@ -2,9 +2,9 @@
  "final": {
   "n": 542,
   "headline": {
-   "inter_scanner": 5.2,
-   "inter_scanner_bridge": 4.8,
-   "inter_scanner_local": 6.1,
+   "inter_scanner": 5.1,
+   "inter_scanner_bridge": 4.7,
+   "inter_scanner_local": 5.7,
    "test_retest": 2.0,
    "vs_bridge": 4.4,
    "n_pipelines": 542
@@ -27,42 +27,42 @@
    "GE vs Philips": {
     "scanner_pairs": 3,
     "subjects": 3,
-    "bridge": 6.4,
-    "local": 5.3,
-    "bridge_top10": 6.4,
-    "local_top10": 5.3
+    "bridge": 6.3,
+    "local": 5.0,
+    "bridge_top10": 6.3,
+    "local_top10": 5.0
    },
    "GE vs Siemens, same site": {
     "scanner_pairs": 2,
     "subjects": 3,
-    "bridge": 5.3,
-    "local": 6.2,
-    "bridge_top10": 5.3,
-    "local_top10": 6.2
+    "bridge": 5.2,
+    "local": 5.7,
+    "bridge_top10": 5.2,
+    "local_top10": 5.7
    },
    "Philips vs Philips": {
     "scanner_pairs": 1,
     "subjects": 1,
-    "bridge": 4.4,
-    "local": 5.1,
-    "bridge_top10": 4.4,
-    "local_top10": 5.1
+    "bridge": 4.6,
+    "local": 4.8,
+    "bridge_top10": 4.6,
+    "local_top10": 4.8
    },
    "Philips vs Siemens": {
     "scanner_pairs": 7,
     "subjects": 5,
-    "bridge": 5.6,
-    "local": 7.6,
-    "bridge_top10": 5.6,
-    "local_top10": 7.6
+    "bridge": 5.5,
+    "local": 7.2,
+    "bridge_top10": 5.5,
+    "local_top10": 7.2
    },
    "Siemens vs Siemens, same site": {
     "scanner_pairs": 3,
     "subjects": 1,
     "bridge": 2.2,
-    "local": 3.7,
+    "local": 4.0,
     "bridge_top10": 2.2,
-    "local_top10": 3.7
+    "local_top10": 4.0
    },
    "test_retest_by_vendor": {
     "Philips": {
@@ -81,7 +81,7 @@
     },
     "GE": {
      "bridge": 2.5,
-     "local": 1.9,
+     "local": 1.8,
      "all": 2.2,
      "all_top10": 2.2,
      "scanners": 2
@@ -92,142 +92,142 @@
    "all": {
     "different": {
      "bridge": 4.2,
-     "local": 6.2,
+     "local": 6.0,
      "bridge_lower": 78,
      "scanner_pairs": 10,
      "subjects": 4
     },
     "similar": {
-     "bridge": 5.6,
-     "local": 5.7,
-     "bridge_lower": 50,
+     "bridge": 5.5,
+     "local": 5.3,
+     "bridge_lower": 48,
      "scanner_pairs": 4,
      "subjects": 2
     },
     "all_pairs": {
-     "bridge": 4.8,
-     "local": 6.1,
-     "bridge_lower": 74,
+     "bridge": 4.7,
+     "local": 5.7,
+     "bridge_lower": 71,
      "scanner_pairs": 16,
      "subjects": 6
     },
     "all_pairs_without_s002001": {
      "bridge": 6.3,
-     "local": 6.3,
-     "bridge_lower": 48,
+     "local": 5.9,
+     "bridge_lower": 41,
      "scanner_pairs": 10,
      "subjects": 5
     },
     "different_without_s002001": {
-     "bridge": 7.4,
-     "local": 7.5,
-     "bridge_lower": 49,
+     "bridge": 7.7,
+     "local": 6.5,
+     "bridge_lower": 44,
      "scanner_pairs": 4,
      "subjects": 3
     },
     "different_without_s004001": {
      "bridge": 3.9,
-     "local": 6.4,
-     "bridge_lower": 81,
+     "local": 6.1,
+     "bridge_lower": 80,
      "scanner_pairs": 9,
      "subjects": 3
     },
     "different_without_s005001": {
      "bridge": 3.8,
-     "local": 6.3,
-     "bridge_lower": 81,
+     "local": 6.2,
+     "bridge_lower": 82,
      "scanner_pairs": 9,
      "subjects": 3
     },
     "different_without_s005002": {
-     "bridge": 4.0,
-     "local": 6.3,
-     "bridge_lower": 79,
+     "bridge": 3.9,
+     "local": 6.2,
+     "bridge_lower": 81,
      "scanner_pairs": 9,
      "subjects": 3
     },
     "local_vs_bridge_different": {
-     "dev": 8.9,
+     "dev": 8.5,
      "floor": 2.2,
-     "median_a": 0.994
+     "median_a": 0.989
     },
     "local_vs_bridge_site2": {
-     "dev": 9.9,
+     "dev": 9.6,
      "floor": 2.3
     },
     "test_retest_site2": {
-     "bridge": 2.1,
+     "bridge": 2.0,
      "local": 2.6
     }
    },
    "top10": {
     "different": {
      "bridge": 4.2,
-     "local": 6.2,
+     "local": 6.0,
      "bridge_lower": 78,
      "scanner_pairs": 10,
      "subjects": 4
     },
     "similar": {
-     "bridge": 5.6,
-     "local": 5.7,
-     "bridge_lower": 50,
+     "bridge": 5.5,
+     "local": 5.3,
+     "bridge_lower": 48,
      "scanner_pairs": 4,
      "subjects": 2
     },
     "all_pairs": {
-     "bridge": 4.8,
-     "local": 6.1,
-     "bridge_lower": 74,
+     "bridge": 4.7,
+     "local": 5.7,
+     "bridge_lower": 71,
      "scanner_pairs": 16,
      "subjects": 6
     },
     "all_pairs_without_s002001": {
      "bridge": 6.3,
-     "local": 6.3,
-     "bridge_lower": 48,
+     "local": 5.9,
+     "bridge_lower": 41,
      "scanner_pairs": 10,
      "subjects": 5
     },
     "different_without_s002001": {
-     "bridge": 7.4,
-     "local": 7.5,
-     "bridge_lower": 49,
+     "bridge": 7.7,
+     "local": 6.5,
+     "bridge_lower": 44,
      "scanner_pairs": 4,
      "subjects": 3
     },
     "different_without_s004001": {
      "bridge": 3.9,
-     "local": 6.4,
-     "bridge_lower": 81,
+     "local": 6.1,
+     "bridge_lower": 80,
      "scanner_pairs": 9,
      "subjects": 3
     },
     "different_without_s005001": {
      "bridge": 3.8,
-     "local": 6.3,
-     "bridge_lower": 81,
+     "local": 6.2,
+     "bridge_lower": 82,
      "scanner_pairs": 9,
      "subjects": 3
     },
     "different_without_s005002": {
-     "bridge": 4.0,
-     "local": 6.3,
-     "bridge_lower": 79,
+     "bridge": 3.9,
+     "local": 6.2,
+     "bridge_lower": 81,
      "scanner_pairs": 9,
      "subjects": 3
     },
     "local_vs_bridge_different": {
-     "dev": 8.9,
+     "dev": 8.5,
      "floor": 2.2,
-     "median_a": 0.994
+     "median_a": 0.989
     },
     "local_vs_bridge_site2": {
-     "dev": 9.9,
+     "dev": 9.6,
      "floor": 2.3
     },
     "test_retest_site2": {
-     "bridge": 2.1,
+     "bridge": 2.0,
      "local": 2.6
     }
    }
@@ -279,10 +279,10 @@
    }
   },
   "site2_fail": {
-   "n": 113,
+   "n": 111,
    "max_a_min": 1.2,
    "max_a_max": 2.18,
-   "n_abs_dev_over_20": 168
+   "n_abs_dev_over_20": 167
   }
  },
  "all": {
@@ -1111,7 +1111,7 @@
    "n_abs_dev_over_20": 0
   }
  },
- "final_good_overlap": 38,
+ "final_good_overlap": 36,
  "final_toolbox6_overlap": [
   "fit-ppm-complex-qsmrs.parity+pdf-qsmrs+medi-qsmrs",
   "laplacian-qsmrs.qsmart+qsmart-qsmrs.parity",

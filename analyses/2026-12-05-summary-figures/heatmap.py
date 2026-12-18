@@ -12,7 +12,7 @@ INK, SOFT, LINE, BG = '#14213D', '#4A5568', '#D3D0C6', '#F7F6F2'
 plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 14, 'axes.labelcolor': SOFT,
     'xtick.color': SOFT, 'ytick.color': SOFT, 'figure.facecolor': BG, 'savefig.facecolor': BG})
 BFR = {'vsharp-qsmrs': 'V-SHARP', 'pdf-qsmrs.parity': 'PDF', 'lbv-qsmrs': 'LBV', 'resharp-qsmrs': 'RESHARP',
-       'sharp-qsmrs': 'SHARP', 'ismv-qsmrs': 'iSMV', 'harperella-qsmrs': 'HARPERELLA',
+       'sharp-qsmrs': 'SHARP', 'ismv-qsmrs': 'iSMV', 'harperella-qsmrs.erode3': 'HARPERELLA',
        'iharperella-qsmrs.wholerim': 'iHARPERELLA', 'bfrnet-qsmrs': 'BFRnet', 'iqfm-qsmrs': 'iQFM'}
 DIP = {'amp-pe-qsmrs': 'AMP-PE', 'fansi-nltgv-qsmrs': 'FANSI-TGV', 'fansi-nltv-qsmrs': 'FANSI-TV',
        'hdqsm-qsmrs': 'HD-QSM', 'heidi-qsmrs': 'HEIDI', 'ilsqr-qsmrs': 'iLSQR', 'ir2qsm-qsmrs': 'IR2QSM',

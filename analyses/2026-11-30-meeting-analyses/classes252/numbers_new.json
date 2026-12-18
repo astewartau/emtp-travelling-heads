@@ -13,73 +13,73 @@
  "differing": {
   "all": {
    "different": {
-    "bridge": 4.6,
-    "local": 6.5,
-    "bridge_lower": 75,
+    "bridge": 4.5,
+    "local": 6.0,
+    "bridge_lower": 73,
     "scanner_pairs": 12,
     "subjects": 4
    },
    "similar": {
-    "bridge": 5.6,
-    "local": 5.7,
-    "bridge_lower": 50,
+    "bridge": 5.5,
+    "local": 5.3,
+    "bridge_lower": 48,
     "scanner_pairs": 4,
     "subjects": 2
    },
    "all_pairs": {
-    "bridge": 4.8,
-    "local": 6.1,
-    "bridge_lower": 74,
+    "bridge": 4.7,
+    "local": 5.7,
+    "bridge_lower": 71,
     "scanner_pairs": 16,
     "subjects": 6
    },
    "all_pairs_without_s002001": {
     "bridge": 6.3,
-    "local": 6.3,
-    "bridge_lower": 48,
+    "local": 5.9,
+    "bridge_lower": 41,
     "scanner_pairs": 10,
     "subjects": 5
    },
    "different_without_s002001": {
-    "bridge": 7.4,
-    "local": 7.7,
-    "bridge_lower": 46,
+    "bridge": 7.6,
+    "local": 6.6,
+    "bridge_lower": 39,
     "scanner_pairs": 6,
     "subjects": 3
    },
    "different_without_s004001": {
-    "bridge": 4.4,
-    "local": 6.4,
-    "bridge_lower": 76,
+    "bridge": 4.3,
+    "local": 5.9,
+    "bridge_lower": 73,
     "scanner_pairs": 11,
     "subjects": 3
    },
    "different_without_s005001": {
-    "bridge": 4.2,
-    "local": 6.4,
-    "bridge_lower": 76,
+    "bridge": 4.1,
+    "local": 6.3,
+    "bridge_lower": 77,
     "scanner_pairs": 10,
     "subjects": 3
    },
    "different_without_s005002": {
-    "bridge": 4.1,
-    "local": 6.3,
-    "bridge_lower": 79,
+    "bridge": 4.0,
+    "local": 6.0,
+    "bridge_lower": 80,
     "scanner_pairs": 10,
     "subjects": 3
    },
    "local_vs_bridge_different": {
-    "dev": 6.8,
+    "dev": 6.6,
     "floor": 2.1,
     "median_a": 0.988
    },
    "local_vs_bridge_site2": {
-    "dev": 9.9,
+    "dev": 9.6,
     "floor": 2.3
    },
    "test_retest_site2": {
-    "bridge": 2.1,
-    "local": 2.5
+    "bridge": 2.0,
+    "local": 2.6
    }
   },
   "top10": {
@@ -91,15 +91,15 @@
     "subjects": 4
    },
    "similar": {
-    "bridge": 7.1,
-    "local": 9.5,
+    "bridge": 7.0,
+    "local": 9.3,
     "bridge_lower": 47,
     "scanner_pairs": 4,
     "subjects": 2
    },
    "all_pairs": {
     "bridge": 4.7,
-    "local": 5.9,
+    "local": 5.7,
     "bridge_lower": 80,
     "scanner_pairs": 16,
     "subjects": 6
@@ -107,46 +107,46 @@
    "all_pairs_without_s002001": {
     "bridge": 6.2,
     "local": 6.1,
-    "bridge_lower": 56,
+    "bridge_lower": 53,
     "scanner_pairs": 10,
     "subjects": 5
    },
    "different_without_s002001": {
     "bridge": 6.4,
     "local": 6.1,
-    "bridge_lower": 56,
+    "bridge_lower": 53,
     "scanner_pairs": 6,
     "subjects": 3
    },
    "different_without_s004001": {
-    "bridge": 3.8,
-    "local": 5.8,
+    "bridge": 3.9,
+    "local": 5.7,
     "bridge_lower": 78,
     "scanner_pairs": 11,
     "subjects": 3
    },
    "different_without_s005001": {
-    "bridge": 3.7,
+    "bridge": 3.8,
     "local": 5.6,
     "bridge_lower": 80,
     "scanner_pairs": 10,
     "subjects": 3
    },
    "different_without_s005002": {
-    "bridge": 3.7,
-    "local": 5.7,
+    "bridge": 3.9,
+    "local": 5.6,
     "bridge_lower": 84,
     "scanner_pairs": 10,
     "subjects": 3
    },
    "local_vs_bridge_different": {
-    "dev": 6.1,
+    "dev": 6.4,
     "floor": 1.9,
     "median_a": 0.993
    },
    "local_vs_bridge_site2": {
     "dev": 8.3,
-    "floor": 2.2
+    "floor": 2.3
    },
    "test_retest_site2": {
     "bridge": 2.1,
@@ -233,17 +233,17 @@
     "site2-skyra"
    ],
    "all": {
-    "local_vs_bridge": 9.9,
-    "local_vs_bridge_p25": 4.0,
-    "local_vs_bridge_p75": 20.4,
+    "local_vs_bridge": 9.6,
+    "local_vs_bridge_p25": 4.1,
+    "local_vs_bridge_p75": 20.3,
     "rescan_floor": 2.3,
-    "rescan_floor_bridge": 2.1,
-    "rescan_floor_local": 2.5,
-    "median_a": 1.016,
+    "rescan_floor_bridge": 2.0,
+    "rescan_floor_local": 2.6,
+    "median_a": 1.014,
     "inter_scanner": {
-     "bridge": 3.2,
-     "local": 6.8,
-     "bridge_lower": 83,
+     "bridge": 3.1,
+     "local": 6.6,
+     "bridge_lower": 86,
      "scanner_pairs": 6,
      "subjects": 1
     },
@@ -263,12 +263,12 @@
     "local_vs_bridge": 8.3,
     "local_vs_bridge_p25": 5.1,
     "local_vs_bridge_p75": 24.0,
-    "rescan_floor": 2.2,
+    "rescan_floor": 2.3,
     "rescan_floor_bridge": 2.1,
     "rescan_floor_local": 2.5,
     "median_a": 1.016,
     "inter_scanner": {
-     "bridge": 2.7,
+     "bridge": 3.0,
      "local": 6.0,
      "bridge_lower": 85,
      "scanner_pairs": 6,
@@ -294,17 +294,17 @@
     "site5-mr750"
    ],
    "all": {
-    "local_vs_bridge": 6.4,
-    "local_vs_bridge_p25": 4.0,
-    "local_vs_bridge_p75": 10.6,
+    "local_vs_bridge": 6.0,
+    "local_vs_bridge_p25": 3.9,
+    "local_vs_bridge_p75": 10.0,
     "rescan_floor": 2.1,
     "rescan_floor_bridge": 2.5,
-    "rescan_floor_local": 1.8,
-    "median_a": 0.978,
+    "rescan_floor_local": 1.7,
+    "median_a": 0.979,
     "inter_scanner": {
-     "bridge": 7.4,
-     "local": 7.7,
-     "bridge_lower": 46,
+     "bridge": 7.6,
+     "local": 6.6,
+     "bridge_lower": 39,
      "scanner_pairs": 6,
      "subjects": 3
     },
@@ -324,16 +324,16 @@
    },
    "good": {
     "local_vs_bridge": 4.4,
-    "local_vs_bridge_p25": 3.1,
+    "local_vs_bridge_p25": 3.2,
     "local_vs_bridge_p75": 8.5,
     "rescan_floor": 1.8,
     "rescan_floor_bridge": 2.3,
-    "rescan_floor_local": 1.6,
+    "rescan_floor_local": 1.7,
     "median_a": 0.992,
     "inter_scanner": {
      "bridge": 6.4,
      "local": 6.1,
-     "bridge_lower": 56,
+     "bridge_lower": 53,
      "scanner_pairs": 6,
      "subjects": 3
     },
@@ -365,13 +365,13 @@
     "local_vs_bridge_p25": 2.6,
     "local_vs_bridge_p75": 4.6,
     "rescan_floor": 1.8,
-    "rescan_floor_bridge": 2.3,
-    "rescan_floor_local": 1.6,
-    "median_a": 0.99,
+    "rescan_floor_bridge": 2.2,
+    "rescan_floor_local": 1.5,
+    "median_a": 0.991,
     "inter_scanner": {
-     "bridge": 5.6,
-     "local": 5.7,
-     "bridge_lower": 50,
+     "bridge": 5.5,
+     "local": 5.3,
+     "bridge_lower": 48,
      "scanner_pairs": 4,
      "subjects": 2
     },
@@ -393,10 +393,10 @@
     "rescan_floor": 1.8,
     "rescan_floor_bridge": 2.3,
     "rescan_floor_local": 1.5,
-    "median_a": 0.986,
+    "median_a": 0.987,
     "inter_scanner": {
-     "bridge": 7.1,
-     "local": 9.5,
+     "bridge": 7.0,
+     "local": 9.3,
      "bridge_lower": 47,
      "scanner_pairs": 4,
      "subjects": 2

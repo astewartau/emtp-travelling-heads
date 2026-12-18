@@ -1,12 +1,12 @@
 {
  "n_pipelines": 543,
- "good_pipelines_n": 42,
+ "good_pipelines_n": 37,
  "good_set_scores": "v11",
  "v12_2": {
   "headline": {
-   "inter_scanner": 5.2,
-   "inter_scanner_bridge": 4.8,
-   "inter_scanner_local": 6.1,
+   "inter_scanner": 5.1,
+   "inter_scanner_bridge": 4.7,
+   "inter_scanner_local": 5.7,
    "test_retest": 2.0,
    "vs_bridge": 4.4,
    "n_pipelines": 543
@@ -29,42 +29,42 @@
    "GE vs Philips": {
     "scanner_pairs": 3,
     "subjects": 3,
-    "bridge": 6.4,
-    "local": 5.3,
-    "bridge_top10": 4.1,
+    "bridge": 6.3,
+    "local": 5.0,
+    "bridge_top10": 4.6,
     "local_top10": 4.8
    },
    "GE vs Siemens, same site": {
     "scanner_pairs": 2,
     "subjects": 3,
-    "bridge": 5.3,
-    "local": 6.2,
-    "bridge_top10": 6.9,
-    "local_top10": 5.9
+    "bridge": 5.2,
+    "local": 5.7,
+    "bridge_top10": 6.7,
+    "local_top10": 5.7
    },
    "Philips vs Philips": {
     "scanner_pairs": 1,
     "subjects": 1,
-    "bridge": 4.4,
-    "local": 5.1,
-    "bridge_top10": 5.0,
-    "local_top10": 4.0
+    "bridge": 4.6,
+    "local": 4.8,
+    "bridge_top10": 4.7,
+    "local_top10": 4.4
    },
    "Philips vs Siemens": {
     "scanner_pairs": 7,
     "subjects": 5,
-    "bridge": 5.6,
-    "local": 7.6,
+    "bridge": 5.5,
+    "local": 7.2,
     "bridge_top10": 4.7,
-    "local_top10": 6.6
+    "local_top10": 6.5
    },
    "Siemens vs Siemens, same site": {
     "scanner_pairs": 3,
     "subjects": 1,
     "bridge": 2.2,
-    "local": 3.7,
-    "bridge_top10": 2.2,
-    "local_top10": 4.0
+    "local": 4.0,
+    "bridge_top10": 2.3,
+    "local_top10": 3.9
    },
    "test_retest_by_vendor": {
     "Philips": {
@@ -83,7 +83,7 @@
     },
     "GE": {
      "bridge": 2.5,
-     "local": 1.9,
+     "local": 1.8,
      "all": 2.2,
      "all_top10": 2.3,
      "scanners": 2
@@ -94,107 +94,107 @@
    "all": {
     "different": {
      "bridge": 4.2,
-     "local": 6.2,
+     "local": 6.0,
      "bridge_lower": 78,
      "scanner_pairs": 10,
      "subjects": 4
     },
     "similar": {
-     "bridge": 5.6,
-     "local": 5.7,
-     "bridge_lower": 50,
+     "bridge": 5.5,
+     "local": 5.3,
+     "bridge_lower": 48,
      "scanner_pairs": 4,
      "subjects": 2
     },
     "all_pairs": {
-     "bridge": 4.8,
-     "local": 6.1,
-     "bridge_lower": 74,
+     "bridge": 4.7,
+     "local": 5.7,
+     "bridge_lower": 71,
      "scanner_pairs": 16,
      "subjects": 6
     },
     "all_pairs_without_s002001": {
      "bridge": 6.3,
-     "local": 6.3,
-     "bridge_lower": 48,
+     "local": 5.9,
+     "bridge_lower": 41,
      "scanner_pairs": 10,
      "subjects": 5
     },
     "different_without_s002001": {
-     "bridge": 7.4,
-     "local": 7.5,
-     "bridge_lower": 49,
+     "bridge": 7.6,
+     "local": 6.4,
+     "bridge_lower": 43,
      "scanner_pairs": 4,
      "subjects": 3
     },
     "different_without_s004001": {
      "bridge": 3.9,
-     "local": 6.4,
-     "bridge_lower": 81,
+     "local": 6.1,
+     "bridge_lower": 79,
      "scanner_pairs": 9,
      "subjects": 3
     },
     "different_without_s005001": {
      "bridge": 3.8,
-     "local": 6.3,
-     "bridge_lower": 81,
+     "local": 6.2,
+     "bridge_lower": 82,
      "scanner_pairs": 9,
      "subjects": 3
     },
     "different_without_s005002": {
-     "bridge": 4.0,
-     "local": 6.3,
-     "bridge_lower": 79,
+     "bridge": 3.9,
+     "local": 6.2,
+     "bridge_lower": 81,
      "scanner_pairs": 9,
      "subjects": 3
     },
     "local_vs_bridge_different": {
-     "dev": 8.9,
+     "dev": 8.4,
      "floor": 2.2,
-     "median_a": 0.994
+     "median_a": 0.989
     },
     "local_vs_bridge_site2": {
-     "dev": 9.9,
+     "dev": 9.6,
      "floor": 2.3
     },
     "test_retest_site2": {
-     "bridge": 2.1,
-     "local": 2.5
+     "bridge": 2.0,
+     "local": 2.6
     }
    },
    "top10": {
     "different": {
      "bridge": 3.5,
-     "local": 5.2,
-     "bridge_lower": 88,
+     "local": 5.1,
+     "bridge_lower": 89,
      "scanner_pairs": 10,
      "subjects": 4
     },
     "similar": {
-     "bridge": 6.3,
-     "local": 6.8,
-     "bridge_lower": 52,
+     "bridge": 5.6,
+     "local": 6.7,
+     "bridge_lower": 54,
      "scanner_pairs": 4,
      "subjects": 2
     },
     "all_pairs": {
      "bridge": 4.1,
-     "local": 5.4,
-     "bridge_lower": 83,
+     "local": 5.0,
+     "bridge_lower": 84,
      "scanner_pairs": 16,
      "subjects": 6
     },
     "all_pairs_without_s002001": {
-     "bridge": 5.7,
+     "bridge": 5.6,
      "local": 6.0,
-     "bridge_lower": 52,
+     "bridge_lower": 54,
      "scanner_pairs": 10,
      "subjects": 5
     },
     "different_without_s002001": {
      "bridge": 5.7,
-     "local": 5.9,
-     "bridge_lower": 40,
+     "local": 6.2,
+     "bridge_lower": 46,
      "scanner_pairs": 4,
      "subjects": 3
     },
@@ -207,30 +207,30 @@
     },
     "different_without_s005001": {
      "bridge": 3.2,
-     "local": 5.2,
-     "bridge_lower": 88,
+     "local": 5.1,
+     "bridge_lower": 89,
      "scanner_pairs": 9,
      "subjects": 3
     },
     "different_without_s005002": {
-     "bridge": 3.4,
-     "local": 5.5,
-     "bridge_lower": 90,
+     "bridge": 3.3,
+     "local": 5.6,
+     "bridge_lower": 89,
      "scanner_pairs": 9,
      "subjects": 3
     },
     "local_vs_bridge_different": {
-     "dev": 6.2,
+     "dev": 6.1,
      "floor": 1.9,
-     "median_a": 1.002
+     "median_a": 1.006
     },
     "local_vs_bridge_site2": {
-     "dev": 7.0,
+     "dev": 6.8,
      "floor": 2.2
     },
     "test_retest_site2": {
      "bridge": 1.9,
-     "local": 2.3
+     "local": 2.4
     }
    }
   }
@@ -242,13 +242,13 @@
   "n_abs_dev_over_20": 13
  },
  "sens_v12_2_scores": {
-  "good_pipelines_n": 42,
-  "overlap_with_v11_set": 28,
+  "good_pipelines_n": 37,
+  "overlap_with_v11_set": 24,
   "v12_2": {
    "headline": {
-    "inter_scanner": 5.2,
-    "inter_scanner_bridge": 4.8,
-    "inter_scanner_local": 6.1,
+    "inter_scanner": 5.1,
+    "inter_scanner_bridge": 4.7,
+    "inter_scanner_local": 5.7,
     "test_retest": 2.0,
     "vs_bridge": 4.4,
     "n_pipelines": 543
@@ -271,49 +271,49 @@
     "GE vs Philips": {
      "scanner_pairs": 3,
      "subjects": 3,
-     "bridge": 6.4,
-     "local": 5.3,
-     "bridge_top10": 4.1,
-     "local_top10": 6.6
+     "bridge": 6.3,
+     "local": 5.0,
+     "bridge_top10": 4.6,
+     "local_top10": 6.7
     },
     "GE vs Siemens, same site": {
      "scanner_pairs": 2,
      "subjects": 3,
-     "bridge": 5.3,
-     "local": 6.2,
-     "bridge_top10": 7.9,
-     "local_top10": 5.8
+     "bridge": 5.2,
+     "local": 5.7,
+     "bridge_top10": 7.0,
+     "local_top10": 5.7
     },
     "Philips vs Philips": {
      "scanner_pairs": 1,
      "subjects": 1,
-     "bridge": 4.4,
-     "local": 5.1,
-     "bridge_top10": 5.8,
-     "local_top10": 5.5
+     "bridge": 4.6,
+     "local": 4.8,
+     "bridge_top10": 5.9,
+     "local_top10": 5.7
     },
     "Philips vs Siemens": {
      "scanner_pairs": 7,
      "subjects": 5,
-     "bridge": 5.6,
-     "local": 7.6,
+     "bridge": 5.5,
+     "local": 7.2,
      "bridge_top10": 4.7,
-     "local_top10": 9.2
+     "local_top10": 9.9
     },
     "Siemens vs Siemens, same site": {
      "scanner_pairs": 3,
      "subjects": 1,
      "bridge": 2.2,
-     "local": 3.7,
-     "bridge_top10": 2.2,
-     "local_top10": 4.1
+     "local": 4.0,
+     "bridge_top10": 2.4,
+     "local_top10": 4.2
     },
     "test_retest_by_vendor": {
      "Philips": {
       "bridge": 2.3,
       "local": 1.4,
       "all": 1.7,
-      "all_top10": 1.7,
+      "all_top10": 1.8,
       "scanners": 3
      },
      "Siemens": {
@@ -325,7 +325,7 @@
      },
      "GE": {
       "bridge": 2.5,
-      "local": 1.9,
+      "local": 1.8,
       "all": 2.2,
       "all_top10": 2.4,
       "scanners": 2
@@ -336,143 +336,143 @@
     "all": {
      "different": {
       "bridge": 4.2,
-      "local": 6.2,
+      "local": 6.0,
       "bridge_lower": 78,
       "scanner_pairs": 10,
       "subjects": 4
      },
      "similar": {
-      "bridge": 5.6,
-      "local": 5.7,
-      "bridge_lower": 50,
+      "bridge": 5.5,
+      "local": 5.3,
+      "bridge_lower": 48,
       "scanner_pairs": 4,
       "subjects": 2
      },
      "all_pairs": {
-      "bridge": 4.8,
-      "local": 6.1,
-      "bridge_lower": 74,
+      "bridge": 4.7,
+      "local": 5.7,
+      "bridge_lower": 71,
       "scanner_pairs": 16,
       "subjects": 6
      },
      "all_pairs_without_s002001": {
       "bridge": 6.3,
-      "local": 6.3,
-      "bridge_lower": 48,
+      "local": 5.9,
+      "bridge_lower": 41,
       "scanner_pairs": 10,
       "subjects": 5
      },
      "different_without_s002001": {
-      "bridge": 7.4,
-      "local": 7.5,
-      "bridge_lower": 49,
-      "scanner_pairs": 4,
-      "subjects": 3
-     },
-     "different_without_s004001": {
-      "bridge": 3.9,
+      "bridge": 7.6,
       "local": 6.4,
-      "bridge_lower": 81,
-      "scanner_pairs": 9,
-      "subjects": 3
-     },
-     "different_without_s005001": {
-      "bridge": 3.8,
-      "local": 6.3,
-      "bridge_lower": 81,
-      "scanner_pairs": 9,
-      "subjects": 3
-     },
-     "different_without_s005002": {
-      "bridge": 4.0,
-      "local": 6.3,
-      "bridge_lower": 79,
-      "scanner_pairs": 9,
-      "subjects": 3
-     },
-     "local_vs_bridge_different": {
-      "dev": 8.9,
-      "floor": 2.2,
-      "median_a": 0.994
-     },
-     "local_vs_bridge_site2": {
-      "dev": 9.9,
-      "floor": 2.3
-     },
-     "test_retest_site2": {
-      "bridge": 2.1,
-      "local": 2.5
-     }
-    },
-    "top10": {
-     "different": {
-      "bridge": 3.6,
-      "local": 6.4,
-      "bridge_lower": 90,
-      "scanner_pairs": 10,
-      "subjects": 4
-     },
-     "similar": {
-      "bridge": 6.7,
-      "local": 8.5,
-      "bridge_lower": 60,
-      "scanner_pairs": 4,
-      "subjects": 2
-     },
-     "all_pairs": {
-      "bridge": 4.3,
-      "local": 6.7,
-      "bridge_lower": 88,
-      "scanner_pairs": 16,
-      "subjects": 6
-     },
-     "all_pairs_without_s002001": {
-      "bridge": 5.9,
-      "local": 6.2,
-      "bridge_lower": 60,
-      "scanner_pairs": 10,
-      "subjects": 5
-     },
-     "different_without_s002001": {
-      "bridge": 5.8,
-      "local": 6.2,
       "bridge_lower": 43,
       "scanner_pairs": 4,
       "subjects": 3
      },
      "different_without_s004001": {
-      "bridge": 3.4,
-      "local": 6.7,
-      "bridge_lower": 90,
+      "bridge": 3.9,
+      "local": 6.1,
+      "bridge_lower": 79,
+      "scanner_pairs": 9,
+      "subjects": 3
+     },
+     "different_without_s005001": {
+      "bridge": 3.8,
+      "local": 6.2,
+      "bridge_lower": 82,
+      "scanner_pairs": 9,
+      "subjects": 3
+     },
+     "different_without_s005002": {
+      "bridge": 3.9,
+      "local": 6.2,
+      "bridge_lower": 81,
+      "scanner_pairs": 9,
+      "subjects": 3
+     },
+     "local_vs_bridge_different": {
+      "dev": 8.4,
+      "floor": 2.2,
+      "median_a": 0.989
+     },
+     "local_vs_bridge_site2": {
+      "dev": 9.6,
+      "floor": 2.3
+     },
+     "test_retest_site2": {
+      "bridge": 2.0,
+      "local": 2.6
+     }
+    },
+    "top10": {
+     "different": {
+      "bridge": 3.6,
+      "local": 6.8,
+      "bridge_lower": 89,
+      "scanner_pairs": 10,
+      "subjects": 4
+     },
+     "similar": {
+      "bridge": 6.1,
+      "local": 8.2,
+      "bridge_lower": 57,
+      "scanner_pairs": 4,
+      "subjects": 2
+     },
+     "all_pairs": {
+      "bridge": 4.3,
+      "local": 7.1,
+      "bridge_lower": 89,
+      "scanner_pairs": 16,
+      "subjects": 6
+     },
+     "all_pairs_without_s002001": {
+      "bridge": 6.1,
+      "local": 6.5,
+      "bridge_lower": 59,
+      "scanner_pairs": 10,
+      "subjects": 5
+     },
+     "different_without_s002001": {
+      "bridge": 5.9,
+      "local": 6.3,
+      "bridge_lower": 46,
+      "scanner_pairs": 4,
+      "subjects": 3
+     },
+     "different_without_s004001": {
+      "bridge": 3.3,
+      "local": 7.0,
+      "bridge_lower": 89,
       "scanner_pairs": 9,
       "subjects": 3
      },
      "different_without_s005001": {
       "bridge": 3.2,
-      "local": 6.1,
+      "local": 7.9,
       "bridge_lower": 95,
       "scanner_pairs": 9,
       "subjects": 3
      },
      "different_without_s005002": {
       "bridge": 3.4,
-      "local": 7.0,
-      "bridge_lower": 98,
+      "local": 7.4,
+      "bridge_lower": 97,
       "scanner_pairs": 9,
       "subjects": 3
      },
      "local_vs_bridge_different": {
-      "dev": 9.0,
+      "dev": 10.2,
       "floor": 2.1,
-      "median_a": 1.028
+      "median_a": 1.047
      },
      "local_vs_bridge_site2": {
-      "dev": 17.1,
+      "dev": 21.0,
       "floor": 2.5
      },
      "test_retest_site2": {
       "bridge": 2.1,
-      "local": 2.8
+      "local": 2.9
      }
     }
    }

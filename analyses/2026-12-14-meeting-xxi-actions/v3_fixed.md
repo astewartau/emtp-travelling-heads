@@ -1,4 +1,4 @@
-fixed local ROI values applied: 8401; pipelines: 61
+fixed local ROI values applied: 8396; pipelines: 61
 | pipeline | simse17 k vs bridge j!=k | real local k vs bridge k (fixed) | real local k vs bridge k (published) | simse17 k vs real local k (fixed) | bridge test-retest |
 |---|---|---|---|---|---|
 | romeo-qsmrs+vsharp-qsmrs+ilsqr-qsmrs | 4.0 (0.960) | 1.1 (0.995) | 2.3 (0.984) | 3.4 (0.966) | 1.6 (1.011) |
@@ -10,4 +10,4 @@ fixed local ROI values applied: 8401; pipelines: 61
 | ukb-qsm | 3.0 (1.030) | 5.3 (1.053) | 5.3 (1.053) | 2.1 (0.982) | 2.1 (1.021) |
 | median, all 61 (n=61) | 3.6 | 8.3 | 7.7 | 4.4 | 2.1 |
 | median, ROMEO chains (fixed) (n=45) | 4.0 | 8.7 | 7.1 | 4.1 | 2.0 |
-| median, non-ROMEO (n=16) | 3.1 | 8.0 | 8.0 | 4.9 | 2.4 |
+| median, non-ROMEO (n=16) | 3.1 | 8.0 | 8.0 | 4.9 | 2.3 |

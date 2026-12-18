@@ -7,19 +7,19 @@
     "run 3": 2
    },
    "local": {
-    "run 1": 6,
-    "run 2": 6,
+    "run 1": 5,
+    "run 2": 7,
     "run 3": 5
    }
   },
   "sessions": 17,
   "p_bridge": 0.002,
-  "p_local": 0.52,
+  "p_local": 0.72,
   "by_run_pair": {
    "bridge run 1\u2013run 2": 2.5,
    "bridge run 1\u2013run 3": 2.4,
    "bridge run 2\u2013run 3": 1.8,
-   "local run 1\u2013run 2": 1.9,
+   "local run 1\u2013run 2": 1.8,
    "local run 1\u2013run 3": 1.6,
    "local run 2\u2013run 3": 1.8
   }

@@ -16,7 +16,7 @@ from analyse_toolbox import TOOLBOX6  # noqa: E402
 # versions). Rule: QSM.rs *Params::default(), unless a Recommended (preselected) QSM.rs rule changes it.
 DROP_STAGE = {
     # background removal
-    'harperella-qsmrs.sti', 'harperella-qsmrs.erode3',
+    'harperella-qsmrs', 'harperella-qsmrs.sti',
     'iharperella-qsmrs', 'iharperella-qsmrs.erode1', 'iharperella-qsmrs.erode3', 'iharperella-qsmrs.wholerim-erode3',
     'pdf-qsmrs', 'pdf-qsmrs.erode3', 'lbv-qsmrs.erode3',
     'vsharp-qsmrs.deconv', 'vsharp-qsmrs.qsmjl', 'ismv-qsmrs.qsmjl',

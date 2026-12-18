@@ -10,10 +10,11 @@ dose checks, alternate rims, parity and parameter versions) that were used to ch
 
 For each method, keep the setting QSMxT runs today: QSM.rs `*Params::default()` (QSMxT CONTRIBUTING P2), unless a
 QSM.rs **Recommended** rule (preselected in QSMxT's advice pop-up, TUI and qsmbly; `--accept-recommendations` on the
-CLI) changes it. **Suggested** and **Reference** (authors') rules are not preselected, so they do not change the
-crossed set. Crossed as the matrix crosses them (field map x background removal x dipole inversion, field map x
-combined method, end-to-end alone). Plus the original authors' own end-to-end pipelines, one each, in the
-authors'-settings version (repro_campaign.yml `chain` entries).
+CLI) changes it. HARPERELLA is the exception: its setting is Ashley's choice (table below). **Suggested** and
+**Reference** (authors') rules are not preselected, so they do not change the crossed set. Crossed as the matrix
+crosses them (field map x background removal x dipole inversion, field map x combined method, end-to-end alone).
+Plus the original authors' own end-to-end pipelines, one each, in the authors'-settings version (repro_campaign.yml
+`chain` entries).
 
 Sources: QSM.rs 780eeeb (`src/pipeline/rules.rs`, `src/bgremove/*.rs`, `src/inversion/*.rs`), QSMxT v12.2.0-7
 (`CONTRIBUTING.md` P2/P3), `~/code/QSM-CI/scripts/repro_campaign.yml`.
@@ -26,7 +27,7 @@ Sources: QSM.rs 780eeeb (`src/pipeline/rules.rs`, `src/bgremove/*.rs`, `src/inve
 | BFR | V-SHARP | `vsharp-qsmrs` | `.deconv`, `.qsmjl` | default no longer deconvolves (#416, as in QSMxT); `.deconv` is the simulation-tuned variant, `.qsmjl` QSM.jl parity |
 | BFR | PDF | `pdf-qsmrs.parity` (300 CG iterations) | `pdf-qsmrs` (30), `.erode3` | QSM.rs default n_cg 30 (PDF.m); Recommended rule `pdf.cg-iterations` = 300, preselected in QSMxT |
 | BFR | iHARPERELLA | `iharperella-qsmrs.wholerim` | base (STI rim), `.erode1`, `.erode3`, `.wholerim-erode3` | Recommended rule `iharperella.whole-rim` (measured, #438) |
-| BFR | HARPERELLA | `harperella-qsmrs` (whole rim, the default) | `.sti` (v11 default), `.erode3` | default |
+| BFR | HARPERELLA | `harperella-qsmrs.erode3` (whole rim, mask eroded 3 voxels first) | base (whole rim, the default), `.sti` (v11 default) | Ashley's choice (18 Dec 2026): HARPERELLA spreads errors from the outer voxels of the brain mask across the brain, which leaves a broad residual on several scanners; eroding the mask 3 voxels first about halves it |
 | BFR | iSMV | `ismv-qsmrs` (Wen 2014, default) | `.qsmjl` | QSM.jl parity variant |
 | BFR | LBV | `lbv-qsmrs` | `.erode3` | erosion dose check |
 | BFR | RESHARP, SHARP, BFRnet, iQFM | base | none | single setting in the matrix |
@@ -89,4 +90,4 @@ final set has HEIDI at QSMxT's setting (`heidi-qsmrs`), crossed.
 | Combined BFR + dipole | 12 (2.2 %) | 20 (1.5 %) |
 | End-to-end | 3 (0.6 %) | 3 (0.2 %) |
 
-Overlap: 38 of the 54 good pipelines are in the final set; 5 of the 6 toolbox pipelines.
+Overlap: 36 of the 54 good pipelines are in the final set; 5 of the 6 toolbox pipelines.

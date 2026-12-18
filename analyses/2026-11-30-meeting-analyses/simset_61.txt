@@ -2,7 +2,7 @@ fit-ppm-complex-qsmrs.parity+pdf-qsmrs+medi-qsmrs
 fit-ppm-complex-qsmrs.parity+tfi-qsmrs.parity
 iqsm-qsmrs
 laplacian-qsmrs+bfrnet-qsmrs+medi-qsmrs
-laplacian-qsmrs+harperella-qsmrs+medi-qsmrs
+laplacian-qsmrs+harperella-qsmrs.erode3+medi-qsmrs
 laplacian-qsmrs+iharperella-qsmrs.wholerim+medi-qsmrs
 laplacian-qsmrs+iqfm-qsmrs+fansi-nltgv-qsmrs
 laplacian-qsmrs+iqfm-qsmrs+fansi-nltv-qsmrs
@@ -18,7 +18,7 @@ romeo-qsmrs+bfrnet-qsmrs+ir2qsm-qsmrs
 romeo-qsmrs+bfrnet-qsmrs+lpcnn-qsmrs
 romeo-qsmrs+bfrnet-qsmrs+medi-qsmrs
 romeo-qsmrs+bfrnet-qsmrs+qsmnet-qsmrs
-romeo-qsmrs+harperella-qsmrs+medi-qsmrs
+romeo-qsmrs+harperella-qsmrs.erode3+medi-qsmrs
 romeo-qsmrs+iharperella-qsmrs.wholerim+medi-qsmrs
 romeo-qsmrs+iqfm-qsmrs+fansi-nltgv-qsmrs
 romeo-qsmrs+iqfm-qsmrs+fansi-nltv-qsmrs

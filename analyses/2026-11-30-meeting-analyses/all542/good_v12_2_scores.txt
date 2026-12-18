@@ -1,6 +1,5 @@
 iqsm-qsmrs
 laplacian-qsmrs+bfrnet-qsmrs+medi-qsmrs
-laplacian-qsmrs+harperella-qsmrs+medi-qsmrs
 laplacian-qsmrs+iqfm-qsmrs+fansi-nltgv-qsmrs
 laplacian-qsmrs+iqfm-qsmrs+fansi-nltv-qsmrs
 laplacian-qsmrs+iqfm-qsmrs+l1qsm-qsmrs
@@ -11,13 +10,10 @@ laplacian-qsmrs+lbv-qsmrs+medi-qsmrs
 laplacian-qsmrs+resharp-qsmrs+fansi-nltgv-qsmrs
 laplacian-qsmrs+resharp-qsmrs+fansi-nltv-qsmrs
 laplacian-qsmrs+tfi-qsmrs
-romeo-qsmrs+bfrnet-qsmrs+ir2qsm-qsmrs
 romeo-qsmrs+bfrnet-qsmrs+medi-qsmrs
-romeo-qsmrs+harperella-qsmrs+medi-qsmrs
 romeo-qsmrs+iqfm-qsmrs+fansi-nltgv-qsmrs
 romeo-qsmrs+iqfm-qsmrs+fansi-nltv-qsmrs
 romeo-qsmrs+iqfm-qsmrs+l1qsm-qsmrs
-romeo-qsmrs+ismv-qsmrs+amp-pe-qsmrs
 romeo-qsmrs+ismv-qsmrs+fansi-nltgv-qsmrs
 romeo-qsmrs+ismv-qsmrs+fansi-nltv-qsmrs
 romeo-qsmrs+lbv-qsmrs+fansi-nltgv-qsmrs
@@ -39,4 +35,3 @@ romeo-qsmrs+resharp-qsmrs+fansi-nltgv-qsmrs
 romeo-qsmrs+resharp-qsmrs+fansi-nltv-qsmrs
 romeo-qsmrs+resharp-qsmrs+l1qsm-qsmrs
 romeo-qsmrs+tfi-qsmrs
-romeo-qsmrs+vsharp-qsmrs+fansi-nltgv-qsmrs

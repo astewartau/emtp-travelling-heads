@@ -18,4 +18,6 @@ Plan, design and full results: `~/work/handovers/2026-12-01-emtp-simulated-proto
 
 Current results are `campaign-fix/campaign_tables_fix.md` and `deck-figs-fix/`. `campaign/` and `deck-figs/` are the 2 Dec versions, kept for comparison.
 
+In the 61-pipeline set HARPERELLA is `harperella-qsmrs.erode3` (decision D15). The two HARPERELLA + MEDI pipelines were run with it on all 204 simulated acquisitions, using the same code as the fix rerun; their rows are at the end of `campaign-fix/sim_rois_fix.csv.gz`, and `campaign-fix/` and `deck-figs-fix/` use them. The plain `harperella-qsmrs` rows stay in the table; `campaign/` uses them.
+
 Still used by `../2026-12-14-meeting-xxi-actions/v3_fixed.py` (single-echo and anisotropic summaries for the 15 Dec regroup). The status is `waiting` because the plan is a proposal: the full simulated-protocols run waits on the group's decision after the pilot report.

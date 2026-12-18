@@ -1,7 +1,7 @@
 subject,scanner_pair,protocol,b0_angle_deg,abs_slope_dev_pct
 s004001,site1-achieva|site4-skyra,bridge,4.3,12.06
 s004001,site1-achieva|site4-skyra,local,4.16,8.28
-s005001,site1-elition|site5-mr750,bridge,13.77,6.3
+s005001,site1-elition|site5-mr750,bridge,13.77,6.29
 s005001,site1-elition|site5-mr750,local,13.76,5.92
 s005001,site1-elition|site5-prisma,bridge,4.31,6.06
 s005001,site1-elition|site5-prisma,local,4.56,7.89
@@ -12,6 +12,6 @@ s005002,site1-achieva|site5-mr750,local,14.57,5.57
 s005002,site1-achieva|site5-prisma,bridge,12.57,11.37
 s005002,site1-achieva|site5-prisma,local,12.07,5.95
 s005002,site5-mr750|site5-prisma,bridge,2.47,3.57
-s005002,site5-mr750|site5-prisma,local,2.57,5.49
+s005002,site5-mr750|site5-prisma,local,2.57,5.48
 s006001,site1-achieva|site6-ingenia,bridge,9.59,4.68
 s006001,site1-achieva|site6-ingenia,local,9.63,4.53

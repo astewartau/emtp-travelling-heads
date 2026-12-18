@@ -12,13 +12,13 @@ s005001,site1-elition,local,0.65,False,2.366,False,-0.595
 s005001,site5-mr750,bridge,-9.57,False,-0.501,False,-0.085
 s005001,site5-mr750,local,-2.472,False,-0.021,False,-1.18
 s005001,site5-prisma,bridge,27.21,True,0.658,False,1.765
-s005001,site5-prisma,local,19.582,True,0.888,False,-0.21
+s005001,site5-prisma,local,19.582,True,0.888,False,-0.2
 s005002,site1-achieva,bridge,28.338,True,6.282,False,-0.39
 s005002,site1-achieva,local,24.724,True,2.972,False,1.065
 s005002,site5-mr750,bridge,-2.302,False,0.412,False,-1.74
 s005002,site5-mr750,local,3.416,True,-0.119,False,-0.12
 s005002,site5-prisma,bridge,-5.623,False,-0.197,False,0.555
-s005002,site5-prisma,local,0.638,False,0.364,False,1.425
+s005002,site5-prisma,local,0.638,False,0.364,False,1.42
 s006001,site1-achieva,bridge,-3.895,False,1.173,False,0.59
 s006001,site1-achieva,local,17.784,True,1.08,False,-0.685
 s006001,site6-ingenia,bridge,13.862,True,2.14,False,0.32

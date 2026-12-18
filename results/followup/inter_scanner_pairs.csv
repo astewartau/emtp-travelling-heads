@@ -1,17 +1,17 @@
 scanner_pair,site_relation,vendor_pair,bridge,local,subjects
-site1-achieva|site2-cimax,inter_site,Philips vs Siemens,4.31,9.0,s002001
-site1-achieva|site2-prisma,inter_site,Philips vs Siemens,4.62,8.36,s002001
-site1-achieva|site2-skyra,inter_site,Philips vs Siemens,4.44,9.59,s002001
+site1-achieva|site2-cimax,inter_site,Philips vs Siemens,4.3,10.57,s002001
+site1-achieva|site2-prisma,inter_site,Philips vs Siemens,4.62,8.45,s002001
+site1-achieva|site2-skyra,inter_site,Philips vs Siemens,4.44,9.76,s002001
 site1-achieva|site3-mr750w,inter_site,GE vs Philips,4.58,4.81,s003001
-site1-achieva|site3-prisma,inter_site,Philips vs Siemens,7.28,6.81,s003001
+site1-achieva|site3-prisma,inter_site,Philips vs Siemens,7.28,6.8,s003001
 site1-achieva|site4-skyra,inter_site,Philips vs Siemens,11.91,8.16,s004001
 site1-achieva|site5-mr750,inter_site,GE vs Philips,10.73,5.76,s005002
 site1-achieva|site5-prisma,inter_site,Philips vs Siemens,11.21,5.99,s005002
 site1-achieva|site6-ingenia,inter_site,Philips vs Philips,4.49,4.7,s006001
 site1-elition|site5-mr750,inter_site,GE vs Philips,6.56,6.0,s005001
-site1-elition|site5-prisma,inter_site,Philips vs Siemens,6.5,7.79,s005001
-site2-cimax|site2-skyra,intra_site,Siemens vs Siemens,2.43,3.48,s002001
-site2-prisma|site2-cimax,intra_site,Siemens vs Siemens,2.62,4.76,s002001
-site2-prisma|site2-skyra,intra_site,Siemens vs Siemens,2.06,4.66,s002001
-site3-mr750w|site3-prisma,intra_site,GE vs Siemens,6.05,5.75,s003001
-site5-mr750|site5-prisma,intra_site,GE vs Siemens,6.04,5.26,"s005001, s005002"
+site1-elition|site5-prisma,inter_site,Philips vs Siemens,6.49,7.79,s005001
+site2-cimax|site2-skyra,intra_site,Siemens vs Siemens,2.42,3.07,s002001
+site2-prisma|site2-cimax,intra_site,Siemens vs Siemens,2.62,5.06,s002001
+site2-prisma|site2-skyra,intra_site,Siemens vs Siemens,2.06,4.02,s002001
+site3-mr750w|site3-prisma,intra_site,GE vs Siemens,6.04,5.74,s003001
+site5-mr750|site5-prisma,intra_site,GE vs Siemens,6.04,5.25,"s005001, s005002"

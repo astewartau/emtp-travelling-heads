@@ -6,7 +6,7 @@
   },
   "pipelines": {
     "total": 1356,
-    "maps": 138309,
+    "maps": 138275,
     "three_step": 1333,
     "combined_or_end_to_end": 23,
     "field_mapping_methods": 3,
@@ -16,8 +16,8 @@
     "with_simulation_score": 541
   },
   "pairs": {
-    "fitted": 622066,
-    "excluded_slope_cap": 210,
+    "fitted": 621936,
+    "excluded_slope_cap": 165,
     "regions_per_fit_min": 8,
     "regions_per_fit_max": 25,
     "share_of_fits_with_all_25_regions_pct": 22.1
@@ -40,13 +40,13 @@
       "median_abs_slope_dev_pct": 1.8,
       "p25_pct": 1.6,
       "p75_pct": 2.2,
-      "p95_pct": 3.3,
+      "p95_pct": 3.4,
       "pipelines_above_25pct": 0,
       "median_r2": 0.994,
       "median_loa_ppb": 7.0,
       "median_loa_corrected_ppb": 6.6,
       "n_pipelines": 1356,
-      "median_sd_slope_pct": 3.2,
+      "median_sd_slope_pct": 3.0,
       "median_abs_slope_dev_without_run1_pct": 1.9
     },
     "inter_scanner_bridge": {
@@ -55,26 +55,26 @@
       "p75_pct": 7.4,
       "p95_pct": 16.1,
       "pipelines_above_25pct": 7,
-      "median_r2": 0.962,
+      "median_r2": 0.963,
       "median_loa_ppb": 18.4,
       "median_loa_corrected_ppb": 17.1,
       "n_pipelines": 1356
     },
     "inter_scanner_local": {
       "median_abs_slope_dev_pct": 5.8,
-      "p25_pct": 4.3,
+      "p25_pct": 4.2,
       "p75_pct": 9.2,
-      "p95_pct": 18.1,
-      "pipelines_above_25pct": 12,
-      "median_r2": 0.966,
-      "median_loa_ppb": 17.4,
-      "median_loa_corrected_ppb": 16.2,
+      "p95_pct": 17.8,
+      "pipelines_above_25pct": 14,
+      "median_r2": 0.968,
+      "median_loa_ppb": 17.2,
+      "median_loa_corrected_ppb": 16.0,
       "n_pipelines": 1356
     }
   },
   "fig5_range_pct": [
-    3.4,
-    13.6
+    3.6,
+    13.5
   ],
   "spread_ppb": {
     "Caudate": {
@@ -94,9 +94,9 @@
         "both": 3.5
       },
       "pipeline": {
-        "bridge": 15.0,
+        "bridge": 14.6,
         "local": 15.1,
-        "both": 15.0
+        "both": 14.9
       },
       "between_subjects": {
         "bridge": 14.8,
@@ -107,7 +107,7 @@
     "Pallidum": {
       "rescan": {
         "bridge": 2.8,
-        "local": 2.4,
+        "local": 2.3,
         "both": 2.6
       },
       "protocol": {

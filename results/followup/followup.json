@@ -4,13 +4,13 @@
       "test_retest_sd_slope_pct": {
         "median": 3.57,
         "p25": 3.07,
-        "p75": 4.9,
+        "p75": 4.89,
         "n_pipelines": 1356
       },
       "test_retest_sd_slope_symmetric_pct": {
         "median": 3.63,
         "p25": 3.11,
-        "p75": 5.05,
+        "p75": 5.03,
         "n_pipelines": 1356
       },
       "test_retest_mean_slope_minus_1_pct": {
@@ -26,13 +26,13 @@
         "n_pipelines": 1356
       },
       "inter_scanner_median_abs_slope_dev_pct": {
-        "median": 5.14,
+        "median": 5.13,
         "p25": 3.97,
         "p75": 7.36,
         "n_pipelines": 1356
       },
       "inter_scanner_iqr_across_scanner_pairs_pct": {
-        "median": 5.66,
+        "median": 5.64,
         "p25": 3.9,
         "p75": 9.31,
         "n_pipelines": 1356
@@ -41,39 +41,39 @@
     },
     "local": {
       "test_retest_sd_slope_pct": {
-        "median": 3.2,
-        "p25": 2.63,
-        "p75": 4.11,
+        "median": 2.96,
+        "p25": 2.54,
+        "p75": 3.62,
         "n_pipelines": 1356
       },
       "test_retest_sd_slope_symmetric_pct": {
-        "median": 3.19,
-        "p25": 2.64,
-        "p75": 4.12,
+        "median": 2.97,
+        "p25": 2.54,
+        "p75": 3.66,
         "n_pipelines": 1356
       },
       "test_retest_mean_slope_minus_1_pct": {
-        "median": 0.21,
-        "p25": -0.08,
-        "p75": 0.5,
+        "median": 0.19,
+        "p25": -0.1,
+        "p75": 0.41,
         "n_pipelines": 1356
       },
       "test_retest_median_abs_slope_dev_pct": {
-        "median": 1.84,
-        "p25": 1.58,
-        "p75": 2.23,
+        "median": 1.81,
+        "p25": 1.56,
+        "p75": 2.2,
         "n_pipelines": 1356
       },
       "inter_scanner_median_abs_slope_dev_pct": {
-        "median": 5.82,
-        "p25": 4.26,
-        "p75": 9.21,
+        "median": 5.75,
+        "p25": 4.22,
+        "p75": 9.18,
         "n_pipelines": 1356
       },
       "inter_scanner_iqr_across_scanner_pairs_pct": {
-        "median": 6.06,
-        "p25": 4.15,
-        "p75": 10.45,
+        "median": 6.08,
+        "p25": 4.16,
+        "p75": 10.5,
         "n_pipelines": 1356
       },
       "n_scanner_pairs": 16
@@ -96,15 +96,15 @@
     },
     "test_retest_local": {
       "loa_ppb": {
-        "median": 7.05,
-        "p25": 4.66,
+        "median": 7.03,
+        "p25": 4.65,
         "p75": 9.37,
         "n_pipelines": 1356
       },
       "loa_corrected_ppb": {
-        "median": 6.6,
-        "p25": 4.19,
-        "p75": 8.97,
+        "median": 6.59,
+        "p25": 4.14,
+        "p75": 8.93,
         "n_pipelines": 1356
       }
     },
@@ -112,41 +112,41 @@
       "loa_ppb": {
         "median": 18.36,
         "p25": 13.23,
-        "p75": 24.28,
+        "p75": 24.26,
         "n_pipelines": 1356
       },
       "loa_corrected_ppb": {
         "median": 17.09,
         "p25": 11.7,
-        "p75": 22.8,
+        "p75": 22.77,
         "n_pipelines": 1356
       }
     },
     "inter_scanner_local": {
       "loa_ppb": {
-        "median": 17.44,
-        "p25": 12.86,
-        "p75": 23.5,
+        "median": 17.2,
+        "p25": 12.66,
+        "p75": 23.21,
         "n_pipelines": 1356
       },
       "loa_corrected_ppb": {
-        "median": 16.18,
-        "p25": 10.38,
-        "p75": 21.8,
+        "median": 16.04,
+        "p25": 10.3,
+        "p75": 21.43,
         "n_pipelines": 1356
       }
     },
     "inter_protocol_local_vs_bridge": {
       "loa_ppb": {
-        "median": 14.27,
-        "p25": 10.48,
+        "median": 14.25,
+        "p25": 10.47,
         "p75": 19.79,
         "n_pipelines": 1356
       },
       "loa_corrected_ppb": {
-        "median": 13.22,
-        "p25": 9.44,
-        "p75": 18.01,
+        "median": 13.24,
+        "p25": 9.43,
+        "p75": 18.05,
         "n_pipelines": 1356
       }
     }
@@ -156,16 +156,16 @@
       "inter_site": {
         "bridge": {
           "median": 6.15,
-          "p25": 4.49,
+          "p25": 4.48,
           "p75": 9.05,
           "n_pipelines": 1356,
           "n_scanner_pairs": 11,
           "n_subjects": 6
         },
         "local": {
-          "median": 6.4,
-          "p25": 4.51,
-          "p75": 10.73,
+          "median": 6.5,
+          "p25": 4.63,
+          "p75": 10.76,
           "n_pipelines": 1356,
           "n_scanner_pairs": 11,
           "n_subjects": 6
@@ -175,15 +175,15 @@
         "bridge": {
           "median": 3.59,
           "p25": 2.78,
-          "p75": 5.37,
+          "p75": 5.36,
           "n_pipelines": 1356,
           "n_scanner_pairs": 5,
           "n_subjects": 4
         },
         "local": {
-          "median": 4.84,
-          "p25": 3.54,
-          "p75": 6.97,
+          "median": 4.66,
+          "p25": 3.46,
+          "p75": 6.72,
           "n_pipelines": 1356,
           "n_scanner_pairs": 5,
           "n_subjects": 4
@@ -201,9 +201,9 @@
           "n_subjects": 5
         },
         "local": {
-          "median": 6.64,
-          "p25": 4.46,
-          "p75": 11.2,
+          "median": 6.66,
+          "p25": 4.54,
+          "p75": 11.25,
           "n_pipelines": 1356,
           "n_scanner_pairs": 12,
           "n_subjects": 5
@@ -211,17 +211,17 @@
       },
       "same_vendor": {
         "bridge": {
-          "median": 2.77,
-          "p25": 2.21,
+          "median": 2.76,
+          "p25": 2.2,
           "p75": 3.75,
           "n_pipelines": 1356,
           "n_scanner_pairs": 4,
           "n_subjects": 2
         },
         "local": {
-          "median": 4.47,
-          "p25": 3.25,
-          "p75": 6.37,
+          "median": 4.13,
+          "p25": 3.13,
+          "p75": 6.05,
           "n_pipelines": 1356,
           "n_scanner_pairs": 4,
           "n_subjects": 2
@@ -232,22 +232,22 @@
       "site1-achieva|site2-cimax": {
         "site_relation": "inter_site",
         "vendors": "Philips vs Siemens",
-        "bridge": 4.31,
-        "local": 9.0,
+        "bridge": 4.3,
+        "local": 10.57,
         "subjects": "s002001"
       },
       "site1-achieva|site2-prisma": {
         "site_relation": "inter_site",
         "vendors": "Philips vs Siemens",
         "bridge": 4.62,
-        "local": 8.36,
+        "local": 8.45,
         "subjects": "s002001"
       },
       "site1-achieva|site2-skyra": {
         "site_relation": "inter_site",
         "vendors": "Philips vs Siemens",
         "bridge": 4.44,
-        "local": 9.59,
+        "local": 9.76,
         "subjects": "s002001"
       },
       "site1-achieva|site3-mr750w": {
@@ -261,7 +261,7 @@
         "site_relation": "inter_site",
         "vendors": "Philips vs Siemens",
         "bridge": 7.28,
-        "local": 6.81,
+        "local": 6.8,
         "subjects": "s003001"
       },
       "site1-achieva|site4-skyra": {
@@ -302,43 +302,43 @@
       "site1-elition|site5-prisma": {
         "site_relation": "inter_site",
         "vendors": "Philips vs Siemens",
-        "bridge": 6.5,
+        "bridge": 6.49,
         "local": 7.79,
         "subjects": "s005001"
       },
       "site2-cimax|site2-skyra": {
         "site_relation": "intra_site",
         "vendors": "Siemens vs Siemens",
-        "bridge": 2.43,
-        "local": 3.48,
+        "bridge": 2.42,
+        "local": 3.07,
         "subjects": "s002001"
       },
       "site2-prisma|site2-cimax": {
         "site_relation": "intra_site",
         "vendors": "Siemens vs Siemens",
         "bridge": 2.62,
-        "local": 4.76,
+        "local": 5.06,
         "subjects": "s002001"
       },
       "site2-prisma|site2-skyra": {
         "site_relation": "intra_site",
         "vendors": "Siemens vs Siemens",
         "bridge": 2.06,
-        "local": 4.66,
+        "local": 4.02,
         "subjects": "s002001"
       },
       "site3-mr750w|site3-prisma": {
         "site_relation": "intra_site",
         "vendors": "GE vs Siemens",
-        "bridge": 6.05,
-        "local": 5.75,
+        "bridge": 6.04,
+        "local": 5.74,
         "subjects": "s003001"
       },
       "site5-mr750|site5-prisma": {
         "site_relation": "intra_site",
         "vendors": "GE vs Siemens",
         "bridge": 6.04,
-        "local": 5.26,
+        "local": 5.25,
         "subjects": "s005001, s005002"
       }
     },
@@ -359,7 +359,7 @@
             ]
           },
           "local": {
-            "median": 5.46,
+            "median": 5.45,
             "p25": 3.38,
             "p75": 8.73,
             "n_pipelines": 1356,
@@ -374,9 +374,9 @@
         },
         "GE vs Siemens (intra_site)": {
           "bridge": {
-            "median": 5.69,
+            "median": 5.68,
             "p25": 3.88,
-            "p75": 8.91,
+            "p75": 8.89,
             "n_pipelines": 1356,
             "n_scanner_pairs": 2,
             "n_subjects": 3,
@@ -386,7 +386,7 @@
             ]
           },
           "local": {
-            "median": 5.72,
+            "median": 5.71,
             "p25": 3.4,
             "p75": 10.96,
             "n_pipelines": 1356,
@@ -441,9 +441,9 @@
             ]
           },
           "local": {
-            "median": 7.34,
-            "p25": 4.97,
-            "p75": 13.93,
+            "median": 7.56,
+            "p25": 5.11,
+            "p75": 14.14,
             "n_pipelines": 1356,
             "n_scanner_pairs": 7,
             "n_subjects": 5,
@@ -473,9 +473,9 @@
             ]
           },
           "local": {
-            "median": 4.38,
-            "p25": 3.0,
-            "p75": 6.77,
+            "median": 4.13,
+            "p25": 2.88,
+            "p75": 6.16,
             "n_pipelines": 1356,
             "n_scanner_pairs": 3,
             "n_subjects": 1,
@@ -585,8 +585,8 @@
             ]
           },
           "local": {
-            "median": 10.58,
-            "p25": 6.45,
+            "median": 12.18,
+            "p25": 6.83,
             "p75": 17.61,
             "n_pipelines": 55,
             "n_scanner_pairs": 7,
@@ -617,9 +617,9 @@
             ]
           },
           "local": {
-            "median": 4.29,
-            "p25": 3.74,
-            "p75": 7.73,
+            "median": 4.26,
+            "p25": 3.36,
+            "p75": 7.7,
             "n_pipelines": 55,
             "n_scanner_pairs": 3,
             "n_subjects": 1,
@@ -636,7 +636,7 @@
       "all": {
         "cross_vendor (inter_site)": {
           "bridge": {
-            "median": 6.43,
+            "median": 6.42,
             "p25": 4.51,
             "p75": 9.82,
             "n_pipelines": 1356,
@@ -656,9 +656,9 @@
             ]
           },
           "local": {
-            "median": 6.56,
-            "p25": 4.62,
-            "p75": 11.8,
+            "median": 6.72,
+            "p25": 4.8,
+            "p75": 11.83,
             "n_pipelines": 1356,
             "n_scanner_pairs": 10,
             "n_subjects": 5,
@@ -678,9 +678,9 @@
         },
         "cross_vendor (intra_site)": {
           "bridge": {
-            "median": 5.69,
+            "median": 5.68,
             "p25": 3.88,
-            "p75": 8.91,
+            "p75": 8.89,
             "n_pipelines": 1356,
             "n_scanner_pairs": 2,
             "n_subjects": 3,
@@ -690,7 +690,7 @@
             ]
           },
           "local": {
-            "median": 5.72,
+            "median": 5.71,
             "p25": 3.4,
             "p75": 10.96,
             "n_pipelines": 1356,
@@ -741,9 +741,9 @@
             ]
           },
           "local": {
-            "median": 4.38,
-            "p25": 3.0,
-            "p75": 6.77,
+            "median": 4.13,
+            "p25": 2.88,
+            "p75": 6.16,
             "n_pipelines": 1356,
             "n_scanner_pairs": 3,
             "n_subjects": 1,
@@ -778,8 +778,8 @@
             ]
           },
           "local": {
-            "median": 8.43,
-            "p25": 6.33,
+            "median": 8.77,
+            "p25": 6.26,
             "p75": 12.86,
             "n_pipelines": 55,
             "n_scanner_pairs": 10,
@@ -863,9 +863,9 @@
             ]
           },
           "local": {
-            "median": 4.29,
-            "p25": 3.74,
-            "p75": 7.73,
+            "median": 4.26,
+            "p25": 3.36,
+            "p75": 7.7,
             "n_pipelines": 55,
             "n_scanner_pairs": 3,
             "n_subjects": 1,
@@ -881,9 +881,9 @@
   },
   "issue_4_protocol_spread": {
     "transform": {
-      "median_slope": 0.986,
-      "p25_slope": 0.948,
-      "p75_slope": 1.031
+      "median_slope": 0.987,
+      "p25_slope": 0.949,
+      "p75_slope": 1.033
     },
     "Caudate": {
       "protocol_sd_ppb": 2.8,
@@ -898,7 +898,7 @@
       "protocol_sd_corrected_ppb": 2.0,
       "rescan_sd_ppb": {
         "bridge": 2.8,
-        "local": 2.4
+        "local": 2.3
       }
     }
   },
@@ -924,7 +924,7 @@
       "site5-prisma": {
         "median": 3.83,
         "p25": 2.01,
-        "p75": 6.15,
+        "p75": 6.13,
         "n_pipelines": 1356
       }
     },
@@ -960,12 +960,12 @@
         "n_pipelines": 1356
       },
       "in_sample_loa": {
-        "median": 12.55,
+        "median": 12.53,
         "p25": 8.82,
         "p75": 18.03,
         "n_pipelines": 1356
       },
-      "share_of_pipelines_loso_better_than_none": 0.35
+      "share_of_pipelines_loso_better_than_none": 0.36
     },
     "site5-mr750": {
       "none_abs_slope_dev": {
@@ -995,7 +995,7 @@
       "in_sample_abs_slope_dev": {
         "median": 1.66,
         "p25": 0.97,
-        "p75": 2.58,
+        "p75": 2.57,
         "n_pipelines": 1356
       },
       "in_sample_loa": {
@@ -1009,26 +1009,26 @@
     "site5-prisma": {
       "none_abs_slope_dev": {
         "median": 6.61,
-        "p25": 3.78,
+        "p25": 3.77,
         "p75": 11.58,
         "n_pipelines": 1356
       },
       "none_loa": {
-        "median": 16.53,
+        "median": 16.52,
         "p25": 12.67,
-        "p75": 22.61,
+        "p75": 22.56,
         "n_pipelines": 1356
       },
       "loso_abs_slope_dev": {
-        "median": 5.81,
+        "median": 5.78,
         "p25": 3.09,
-        "p75": 9.11,
+        "p75": 9.1,
         "n_pipelines": 1356
       },
       "loso_loa": {
-        "median": 15.87,
+        "median": 15.84,
         "p25": 11.75,
-        "p75": 21.9,
+        "p75": 21.78,
         "n_pipelines": 1356
       },
       "in_sample_abs_slope_dev": {
@@ -1038,9 +1038,9 @@
         "n_pipelines": 1356
       },
       "in_sample_loa": {
-        "median": 14.63,
+        "median": 14.62,
         "p25": 11.02,
-        "p75": 20.06,
+        "p75": 20.04,
         "n_pipelines": 1356
       },
       "share_of_pipelines_loso_better_than_none": 0.52
@@ -1072,7 +1072,7 @@
       },
       "in_sample_abs_slope_dev": {
         "median": 1.1,
-        "p25": 0.78,
+        "p25": 0.77,
         "p75": 1.53,
         "n_pipelines": 1356
       },
@@ -1099,52 +1099,52 @@
         "local_vs_bridge": {
           "median_slope": {
             "median": 0.99,
-            "p25": 0.94,
-            "p75": 1.05,
+            "p25": 0.95,
+            "p75": 1.07,
             "n_pipelines": 1356
           },
           "median_abs_slope_dev_pct": {
-            "median": 8.19,
+            "median": 8.6,
             "p25": 5.1,
-            "p75": 15.96,
+            "p75": 16.61,
             "n_pipelines": 1356
           },
           "rescan_floor_abs_slope_dev_pct": {
-            "median": 2.29,
-            "p25": 1.96,
-            "p75": 2.68,
+            "median": 2.21,
+            "p25": 1.91,
+            "p75": 2.58,
             "n_pipelines": 1356
           },
           "n_subjects": 4
         },
         "test_retest_abs_slope_dev_pct": {
           "bridge": {
-            "median": 2.34,
+            "median": 2.33,
             "p25": 1.93,
             "p75": 2.78,
             "n_pipelines": 1356
           },
           "local": {
-            "median": 2.25,
-            "p25": 1.82,
-            "p75": 2.78,
+            "median": 2.09,
+            "p25": 1.74,
+            "p75": 2.56,
             "n_pipelines": 1356
           }
         },
         "inter_scanner_matched_pairs": {
           "bridge_abs_slope_dev_pct": {
             "median": 4.57,
-            "p25": 3.54,
+            "p25": 3.53,
             "p75": 6.8,
             "n_pipelines": 1356
           },
           "local_abs_slope_dev_pct": {
-            "median": 6.0,
+            "median": 5.86,
             "p25": 4.28,
-            "p75": 9.95,
+            "p75": 9.94,
             "n_pipelines": 1356
           },
-          "median_bridge_minus_local_pct": -1.34,
+          "median_bridge_minus_local_pct": -1.28,
           "share_of_pipelines_bridge_lower": 0.72,
           "scanner_pairs": [
             "site1-achieva|site2-cimax",
@@ -1166,14 +1166,14 @@
           ],
           "none_abs_slope_dev_pct": {
             "median": 6.61,
-            "p25": 3.78,
+            "p25": 3.77,
             "p75": 11.58,
             "n_pipelines": 1356
           },
           "loso_abs_slope_dev_pct": {
-            "median": 5.81,
+            "median": 5.78,
             "p25": 3.09,
-            "p75": 9.11,
+            "p75": 9.1,
             "n_pipelines": 1356
           },
           "in_sample_abs_slope_dev_pct": {
@@ -1196,21 +1196,21 @@
         ],
         "local_vs_bridge": {
           "median_slope": {
-            "median": 0.98,
-            "p25": 0.95,
+            "median": 0.99,
+            "p25": 0.96,
             "p75": 1.02,
             "n_pipelines": 1356
           },
           "median_abs_slope_dev_pct": {
-            "median": 6.6,
-            "p25": 4.67,
-            "p75": 10.99,
+            "median": 6.66,
+            "p25": 4.63,
+            "p75": 11.07,
             "n_pipelines": 1356
           },
           "rescan_floor_abs_slope_dev_pct": {
-            "median": 2.26,
-            "p25": 1.93,
-            "p75": 2.71,
+            "median": 2.21,
+            "p25": 1.89,
+            "p75": 2.59,
             "n_pipelines": 1356
           },
           "n_subjects": 4
@@ -1223,27 +1223,27 @@
             "n_pipelines": 1356
           },
           "local": {
-            "median": 2.12,
-            "p25": 1.72,
-            "p75": 2.61,
+            "median": 2.02,
+            "p25": 1.66,
+            "p75": 2.47,
             "n_pipelines": 1356
           }
         },
         "inter_scanner_matched_pairs": {
           "bridge_abs_slope_dev_pct": {
-            "median": 4.99,
+            "median": 4.98,
             "p25": 3.9,
             "p75": 7.36,
             "n_pipelines": 1356
           },
           "local_abs_slope_dev_pct": {
-            "median": 5.99,
+            "median": 5.89,
             "p25": 4.26,
-            "p75": 10.24,
+            "p75": 10.09,
             "n_pipelines": 1356
           },
-          "median_bridge_minus_local_pct": -0.95,
-          "share_of_pipelines_bridge_lower": 0.66,
+          "median_bridge_minus_local_pct": -0.89,
+          "share_of_pipelines_bridge_lower": 0.65,
           "scanner_pairs": [
             "site1-achieva|site2-cimax",
             "site1-achieva|site2-prisma",
@@ -1266,13 +1266,13 @@
             "site5-prisma"
           ],
           "none_abs_slope_dev_pct": {
-            "median": 5.9,
+            "median": 5.88,
             "p25": 3.82,
             "p75": 9.75,
             "n_pipelines": 1356
           },
           "loso_abs_slope_dev_pct": {
-            "median": 5.19,
+            "median": 5.18,
             "p25": 3.55,
             "p75": 7.49,
             "n_pipelines": 1356
@@ -1302,15 +1302,15 @@
             "n_pipelines": 1356
           },
           "median_abs_slope_dev_pct": {
-            "median": 4.03,
-            "p25": 2.94,
+            "median": 4.02,
+            "p25": 2.93,
             "p75": 5.45,
             "n_pipelines": 1356
           },
           "rescan_floor_abs_slope_dev_pct": {
             "median": 2.0,
             "p25": 1.66,
-            "p75": 2.4,
+            "p75": 2.39,
             "n_pipelines": 1356
           },
           "n_subjects": 6
@@ -1331,19 +1331,19 @@
         },
         "inter_scanner_matched_pairs": {
           "bridge_abs_slope_dev_pct": {
-            "median": 6.09,
-            "p25": 3.58,
-            "p75": 10.18,
+            "median": 6.08,
+            "p25": 3.57,
+            "p75": 10.14,
             "n_pipelines": 1356
           },
           "local_abs_slope_dev_pct": {
-            "median": 5.92,
-            "p25": 3.63,
+            "median": 5.89,
+            "p25": 3.62,
             "p75": 10.28,
             "n_pipelines": 1356
           },
-          "median_bridge_minus_local_pct": 0.08,
-          "share_of_pipelines_bridge_lower": 0.48,
+          "median_bridge_minus_local_pct": 0.07,
+          "share_of_pipelines_bridge_lower": 0.49,
           "scanner_pairs": [
             "site1-achieva|site3-mr750w",
             "site1-achieva|site3-prisma",
@@ -1374,7 +1374,7 @@
             "p75": 1.47,
             "n_pipelines": 1356
           },
-          "share_of_pipelines_loso_better_than_none": 0.35
+          "share_of_pipelines_loso_better_than_none": 0.36
         }
       }
     },
@@ -1390,21 +1390,21 @@
         ],
         "local_vs_bridge": {
           "median_slope": {
-            "median": 1.06,
+            "median": 1.12,
             "p25": 0.98,
             "p75": 1.2,
             "n_pipelines": 55
           },
           "median_abs_slope_dev_pct": {
-            "median": 17.46,
-            "p25": 6.0,
-            "p75": 26.23,
+            "median": 17.09,
+            "p25": 6.68,
+            "p75": 26.43,
             "n_pipelines": 55
           },
           "rescan_floor_abs_slope_dev_pct": {
-            "median": 2.15,
-            "p25": 1.87,
-            "p75": 2.4,
+            "median": 2.04,
+            "p25": 1.85,
+            "p75": 2.38,
             "n_pipelines": 55
           },
           "n_subjects": 4
@@ -1417,9 +1417,9 @@
             "n_pipelines": 55
           },
           "local": {
-            "median": 2.22,
-            "p25": 1.66,
-            "p75": 2.62,
+            "median": 2.09,
+            "p25": 1.74,
+            "p75": 2.55,
             "n_pipelines": 55
           }
         },
@@ -1431,9 +1431,9 @@
             "n_pipelines": 55
           },
           "local_abs_slope_dev_pct": {
-            "median": 7.52,
-            "p25": 5.33,
-            "p75": 10.04,
+            "median": 7.83,
+            "p25": 5.45,
+            "p75": 10.2,
             "n_pipelines": 55
           },
           "median_bridge_minus_local_pct": -2.79,
@@ -1494,15 +1494,15 @@
             "n_pipelines": 55
           },
           "median_abs_slope_dev_pct": {
-            "median": 6.74,
-            "p25": 5.31,
+            "median": 7.06,
+            "p25": 5.51,
             "p75": 15.0,
             "n_pipelines": 55
           },
           "rescan_floor_abs_slope_dev_pct": {
-            "median": 2.25,
-            "p25": 1.87,
-            "p75": 2.55,
+            "median": 2.15,
+            "p25": 1.9,
+            "p75": 2.48,
             "n_pipelines": 55
           },
           "n_subjects": 4
@@ -1515,9 +1515,9 @@
             "n_pipelines": 55
           },
           "local": {
-            "median": 2.28,
-            "p25": 1.76,
-            "p75": 2.55,
+            "median": 2.2,
+            "p25": 1.68,
+            "p75": 2.52,
             "n_pipelines": 55
           }
         },
@@ -1529,13 +1529,13 @@
             "n_pipelines": 55
           },
           "local_abs_slope_dev_pct": {
-            "median": 7.34,
-            "p25": 5.52,
-            "p75": 10.04,
+            "median": 7.57,
+            "p25": 5.58,
+            "p75": 10.1,
             "n_pipelines": 55
           },
           "median_bridge_minus_local_pct": -2.39,
-          "share_of_pipelines_bridge_lower": 0.89,
+          "share_of_pipelines_bridge_lower": 0.87,
           "scanner_pairs": [
             "site1-achieva|site2-cimax",
             "site1-achieva|site2-prisma",
@@ -1682,21 +1682,21 @@
         ],
         "local_vs_bridge": {
           "median_slope": {
-            "median": 1.01,
-            "p25": 0.94,
-            "p75": 1.13,
+            "median": 1.02,
+            "p25": 0.95,
+            "p75": 1.14,
             "n_pipelines": 136
           },
           "median_abs_slope_dev_pct": {
-            "median": 9.29,
-            "p25": 5.09,
-            "p75": 19.99,
+            "median": 11.42,
+            "p25": 5.13,
+            "p75": 20.12,
             "n_pipelines": 136
           },
           "rescan_floor_abs_slope_dev_pct": {
-            "median": 2.08,
-            "p25": 1.77,
-            "p75": 2.4,
+            "median": 2.02,
+            "p25": 1.75,
+            "p75": 2.35,
             "n_pipelines": 136
           },
           "n_subjects": 4
@@ -1709,9 +1709,9 @@
             "n_pipelines": 136
           },
           "local": {
-            "median": 2.09,
-            "p25": 1.68,
-            "p75": 2.57,
+            "median": 2.01,
+            "p25": 1.64,
+            "p75": 2.34,
             "n_pipelines": 136
           }
         },
@@ -1723,13 +1723,13 @@
             "n_pipelines": 136
           },
           "local_abs_slope_dev_pct": {
-            "median": 6.13,
-            "p25": 4.49,
-            "p75": 9.82,
+            "median": 6.11,
+            "p25": 4.47,
+            "p75": 9.88,
             "n_pipelines": 136
           },
-          "median_bridge_minus_local_pct": -2.1,
-          "share_of_pipelines_bridge_lower": 0.85,
+          "median_bridge_minus_local_pct": -2.07,
+          "share_of_pipelines_bridge_lower": 0.82,
           "scanner_pairs": [
             "site1-achieva|site2-cimax",
             "site1-achieva|site2-prisma",
@@ -1780,21 +1780,21 @@
         ],
         "local_vs_bridge": {
           "median_slope": {
-            "median": 0.99,
+            "median": 1.0,
             "p25": 0.95,
             "p75": 1.03,
             "n_pipelines": 136
           },
           "median_abs_slope_dev_pct": {
             "median": 6.68,
-            "p25": 4.42,
-            "p75": 12.11,
+            "p25": 4.54,
+            "p75": 12.2,
             "n_pipelines": 136
           },
           "rescan_floor_abs_slope_dev_pct": {
-            "median": 2.06,
-            "p25": 1.79,
-            "p75": 2.41,
+            "median": 2.04,
+            "p25": 1.78,
+            "p75": 2.33,
             "n_pipelines": 136
           },
           "n_subjects": 4
@@ -1807,9 +1807,9 @@
             "n_pipelines": 136
           },
           "local": {
-            "median": 1.96,
-            "p25": 1.58,
-            "p75": 2.33,
+            "median": 1.87,
+            "p25": 1.56,
+            "p75": 2.22,
             "n_pipelines": 136
           }
         },
@@ -1821,13 +1821,13 @@
             "n_pipelines": 136
           },
           "local_abs_slope_dev_pct": {
-            "median": 6.47,
-            "p25": 4.6,
-            "p75": 9.79,
+            "median": 6.41,
+            "p25": 4.53,
+            "p75": 9.64,
             "n_pipelines": 136
           },
-          "median_bridge_minus_local_pct": -1.73,
-          "share_of_pipelines_bridge_lower": 0.79,
+          "median_bridge_minus_local_pct": -1.7,
+          "share_of_pipelines_bridge_lower": 0.77,
           "scanner_pairs": [
             "site1-achieva|site2-cimax",
             "site1-achieva|site2-prisma",
@@ -1968,19 +1968,19 @@
       "rms_ln_slope_test_retest_pct": {
         "median": 3.61,
         "p25": 3.09,
-        "p75": 5.02,
+        "p75": 5.0,
         "n_pipelines": 1356
       },
       "rms_ln_slope_inter_scanner_pct": {
-        "median": 8.53,
+        "median": 8.52,
         "p25": 6.67,
-        "p75": 13.23,
+        "p75": 13.16,
         "n_pipelines": 1356
       },
       "systematic_rms_pct": {
-        "median": 7.55,
+        "median": 7.53,
         "p25": 5.69,
-        "p75": 11.88,
+        "p75": 11.78,
         "n_pipelines": 1356
       },
       "run_averaged_inter_scanner_median_abs_slope_dev_pct": {
@@ -1992,44 +1992,44 @@
     },
     "local": {
       "rms_ln_slope_test_retest_pct": {
-        "median": 3.18,
-        "p25": 2.63,
-        "p75": 4.1,
+        "median": 2.96,
+        "p25": 2.53,
+        "p75": 3.64,
         "n_pipelines": 1356
       },
       "rms_ln_slope_inter_scanner_pct": {
-        "median": 11.88,
-        "p25": 7.04,
-        "p75": 18.72,
+        "median": 11.99,
+        "p25": 6.98,
+        "p75": 18.84,
         "n_pipelines": 1356
       },
       "systematic_rms_pct": {
-        "median": 11.1,
-        "p25": 5.95,
-        "p75": 18.31,
+        "median": 11.57,
+        "p25": 6.32,
+        "p75": 18.45,
         "n_pipelines": 1356
       },
       "run_averaged_inter_scanner_median_abs_slope_dev_pct": {
-        "median": 5.48,
-        "p25": 3.55,
-        "p75": 8.77,
+        "median": 5.57,
+        "p25": 3.79,
+        "p75": 8.81,
         "n_pipelines": 1356
       }
     },
-    "share_of_pipelines_bridge_systematic_lower": 0.64,
-    "run_averaged_share_of_pipelines_bridge_lower": 0.63,
+    "share_of_pipelines_bridge_systematic_lower": 0.65,
+    "run_averaged_share_of_pipelines_bridge_lower": 0.65,
     "run_averaged_by_scanner_pair_pct": {
       "site1-achieva|site2-cimax": {
         "bridge": 4.06,
-        "local": 7.94
+        "local": 9.51
       },
       "site1-achieva|site2-prisma": {
         "bridge": 4.13,
-        "local": 8.1
+        "local": 8.29
       },
       "site1-achieva|site2-skyra": {
         "bridge": 4.05,
-        "local": 8.19
+        "local": 9.67
       },
       "site1-achieva|site3-mr750w": {
         "bridge": 4.41,
@@ -2037,7 +2037,7 @@
       },
       "site1-achieva|site3-prisma": {
         "bridge": 7.51,
-        "local": 6.72
+        "local": 6.71
       },
       "site1-achieva|site4-skyra": {
         "bridge": 11.73,
@@ -2061,23 +2061,23 @@
       },
       "site1-elition|site5-prisma": {
         "bridge": 5.36,
-        "local": 7.69
+        "local": 7.7
       },
       "site2-cimax|site2-skyra": {
         "bridge": 1.81,
-        "local": 1.84
+        "local": 1.71
       },
       "site2-prisma|site2-cimax": {
         "bridge": 2.22,
-        "local": 3.95
+        "local": 4.44
       },
       "site2-prisma|site2-skyra": {
         "bridge": 1.39,
-        "local": 3.68
+        "local": 3.75
       },
       "site3-mr750w|site3-prisma": {
-        "bridge": 5.82,
-        "local": 5.75
+        "bridge": 5.81,
+        "local": 5.73
       },
       "site5-mr750|site5-prisma": {
         "bridge": 5.91,
@@ -2116,27 +2116,27 @@
     },
     "sd_of_slope_within_pipeline_pct": {
       "total": {
-        "median": 9.0,
-        "p25": 5.8,
-        "p75": 14.09,
+        "median": 9.01,
+        "p25": 5.77,
+        "p75": 14.03,
         "n_pipelines": 1356
       },
       "runs": {
-        "median": 1.4,
-        "p25": 1.08,
-        "p75": 1.81,
+        "median": 1.36,
+        "p25": 1.05,
+        "p75": 1.75,
         "n_pipelines": 1356
       },
       "protocols": {
-        "median": 2.72,
-        "p25": 1.92,
+        "median": 2.69,
+        "p25": 1.91,
         "p75": 4.12,
         "n_pipelines": 1356
       },
       "scanners": {
-        "median": 4.28,
+        "median": 4.25,
         "p25": 2.98,
-        "p75": 6.74,
+        "p75": 6.67,
         "n_pipelines": 1356
       },
       "subjects": {
@@ -2149,11 +2149,11 @@
     "Caudate": {
       "none": {
         "pipeline_sd_ppb": {
-          "bridge": 15.0,
+          "bridge": 14.6,
           "local": 15.1
         },
         "pipeline_sd_held_out_scans_ppb": {
-          "bridge": 15.1,
+          "bridge": 14.9,
           "local": 15.1
         },
         "scanner_sd_ppb": {
@@ -2168,7 +2168,7 @@
       },
       "global_in_sample": {
         "pipeline_sd_ppb": {
-          "bridge": 9.9,
+          "bridge": 9.7,
           "local": 7.7
         },
         "pipeline_sd_held_out_scans_ppb": {
@@ -2196,7 +2196,7 @@
         },
         "scanner_sd_ppb": {
           "bridge": 3.4,
-          "local": 4.2
+          "local": 4.1
         },
         "protocol_sd_ppb": 2.9,
         "between_subjects_sd_ppb": {
@@ -2212,7 +2212,7 @@
           "local": 32.3
         },
         "pipeline_sd_held_out_scans_ppb": {
-          "bridge": 32.1,
+          "bridge": 32.0,
           "local": 32.3
         },
         "scanner_sd_ppb": {
@@ -2228,11 +2228,11 @@
       "global_in_sample": {
         "pipeline_sd_ppb": {
           "bridge": 11.4,
-          "local": 11.8
+          "local": 11.7
         },
         "pipeline_sd_held_out_scans_ppb": {
           "bridge": 11.7,
-          "local": 11.8
+          "local": 11.7
         },
         "scanner_sd_ppb": {
           "bridge": 6.3,
@@ -2255,9 +2255,9 @@
         },
         "scanner_sd_ppb": {
           "bridge": 6.2,
-          "local": 6.5
+          "local": 6.4
         },
-        "protocol_sd_ppb": 3.9,
+        "protocol_sd_ppb": 3.8,
         "between_subjects_sd_ppb": {
           "bridge": 31.0,
           "local": 26.2
@@ -2279,23 +2279,23 @@
             "n_conditions": 29
           },
           "rms_from_consensus_ppb": {
-            "median": 11.71,
-            "p25": 9.39,
-            "p75": 17.35,
+            "median": 11.55,
+            "p25": 9.48,
+            "p75": 17.5,
             "n_pipelines": 55
           }
         },
         "in_sample": {
           "pipeline_sd_ppb": {
-            "median": 8.55,
-            "p25": 7.29,
-            "p75": 9.97,
+            "median": 8.57,
+            "p25": 7.3,
+            "p75": 9.96,
             "n_conditions": 29
           },
           "rms_from_consensus_ppb": {
-            "median": 9.97,
-            "p25": 8.37,
-            "p75": 13.95,
+            "median": 10.11,
+            "p25": 8.26,
+            "p75": 14.68,
             "n_pipelines": 55
           }
         },
@@ -2307,15 +2307,15 @@
             "n_conditions": 29
           },
           "rms_from_consensus_ppb": {
-            "median": 9.34,
+            "median": 9.37,
             "p25": 8.26,
-            "p75": 14.49,
+            "p75": 15.28,
             "n_pipelines": 55
           }
         }
       },
       "Pallidum": {
-        "scanner_sd_ppb": 7.9,
+        "scanner_sd_ppb": 7.5,
         "rescan_sd_ppb": 2.8,
         "none": {
           "pipeline_sd_ppb": {
@@ -2325,23 +2325,23 @@
             "n_conditions": 29
           },
           "rms_from_consensus_ppb": {
-            "median": 20.09,
-            "p25": 9.59,
-            "p75": 27.21,
+            "median": 19.63,
+            "p25": 8.79,
+            "p75": 26.34,
             "n_pipelines": 55
           }
         },
         "in_sample": {
           "pipeline_sd_ppb": {
-            "median": 9.02,
-            "p25": 6.47,
+            "median": 9.03,
+            "p25": 6.5,
             "p75": 11.74,
             "n_conditions": 29
           },
           "rms_from_consensus_ppb": {
-            "median": 12.47,
-            "p25": 7.2,
-            "p75": 17.25,
+            "median": 11.9,
+            "p25": 7.34,
+            "p75": 16.51,
             "n_pipelines": 55
           }
         },
@@ -2353,9 +2353,9 @@
             "n_conditions": 29
           },
           "rms_from_consensus_ppb": {
-            "median": 12.71,
-            "p25": 7.9,
-            "p75": 19.49,
+            "median": 12.64,
+            "p25": 7.78,
+            "p75": 19.59,
             "n_pipelines": 55
           }
         }
@@ -2364,7 +2364,7 @@
     "good_top25": {
       "n_pipelines": 136,
       "Caudate": {
-        "scanner_sd_ppb": 3.5,
+        "scanner_sd_ppb": 3.6,
         "rescan_sd_ppb": 1.6,
         "none": {
           "pipeline_sd_ppb": {
@@ -2374,23 +2374,23 @@
             "n_conditions": 29
           },
           "rms_from_consensus_ppb": {
-            "median": 11.03,
-            "p25": 8.52,
-            "p75": 14.27,
+            "median": 11.02,
+            "p25": 8.54,
+            "p75": 14.22,
             "n_pipelines": 136
           }
         },
         "in_sample": {
           "pipeline_sd_ppb": {
-            "median": 8.02,
-            "p25": 6.73,
-            "p75": 8.88,
+            "median": 8.03,
+            "p25": 6.74,
+            "p75": 8.9,
             "n_conditions": 29
           },
           "rms_from_consensus_ppb": {
-            "median": 8.31,
-            "p25": 5.98,
-            "p75": 12.48,
+            "median": 8.41,
+            "p25": 6.01,
+            "p75": 12.83,
             "n_pipelines": 136
           }
         },
@@ -2402,9 +2402,9 @@
             "n_conditions": 29
           },
           "rms_from_consensus_ppb": {
-            "median": 8.84,
-            "p25": 6.09,
-            "p75": 12.37,
+            "median": 8.86,
+            "p25": 6.08,
+            "p75": 12.95,
             "n_pipelines": 136
           }
         }
@@ -2420,23 +2420,23 @@
             "n_conditions": 29
           },
           "rms_from_consensus_ppb": {
-            "median": 20.3,
-            "p25": 12.23,
-            "p75": 33.0,
+            "median": 20.29,
+            "p25": 12.42,
+            "p75": 32.83,
             "n_pipelines": 136
           }
         },
         "in_sample": {
           "pipeline_sd_ppb": {
-            "median": 9.52,
+            "median": 9.53,
             "p25": 7.64,
             "p75": 11.48,
             "n_conditions": 29
           },
           "rms_from_consensus_ppb": {
-            "median": 10.23,
-            "p25": 7.63,
-            "p75": 15.03,
+            "median": 10.17,
+            "p25": 7.58,
+            "p75": 15.21,
             "n_pipelines": 136
           }
         },
@@ -2448,9 +2448,9 @@
             "n_conditions": 29
           },
           "rms_from_consensus_ppb": {
-            "median": 12.01,
-            "p25": 8.33,
-            "p75": 16.34,
+            "median": 12.0,
+            "p25": 8.28,
+            "p75": 16.24,
             "n_pipelines": 136
           }
         }
@@ -2469,23 +2469,23 @@
             "n_conditions": 29
           },
           "rms_from_consensus_ppb": {
-            "median": 11.14,
-            "p25": 7.45,
-            "p75": 16.1,
+            "median": 11.27,
+            "p25": 7.46,
+            "p75": 16.23,
             "n_pipelines": 1356
           }
         },
         "in_sample": {
           "pipeline_sd_ppb": {
-            "median": 9.49,
-            "p25": 7.65,
-            "p75": 11.5,
+            "median": 9.5,
+            "p25": 7.68,
+            "p75": 11.51,
             "n_conditions": 29
           },
           "rms_from_consensus_ppb": {
-            "median": 8.33,
-            "p25": 5.53,
-            "p75": 12.4,
+            "median": 8.48,
+            "p25": 5.54,
+            "p75": 12.48,
             "n_pipelines": 1356
           }
         },
@@ -2497,16 +2497,16 @@
             "n_conditions": 29
           },
           "rms_from_consensus_ppb": {
-            "median": 8.25,
-            "p25": 5.48,
-            "p75": 13.09,
+            "median": 8.31,
+            "p25": 5.53,
+            "p75": 13.3,
             "n_pipelines": 1356
           }
         }
       },
       "Pallidum": {
-        "scanner_sd_ppb": 5.8,
-        "rescan_sd_ppb": 2.5,
+        "scanner_sd_ppb": 5.9,
+        "rescan_sd_ppb": 2.4,
         "none": {
           "pipeline_sd_ppb": {
             "median": 32.32,
@@ -2515,23 +2515,23 @@
             "n_conditions": 29
           },
           "rms_from_consensus_ppb": {
-            "median": 23.16,
-            "p25": 13.71,
-            "p75": 35.1,
+            "median": 23.23,
+            "p25": 13.63,
+            "p75": 35.19,
             "n_pipelines": 1356
           }
         },
         "in_sample": {
           "pipeline_sd_ppb": {
-            "median": 11.78,
-            "p25": 9.78,
+            "median": 11.74,
+            "p25": 9.77,
             "p75": 15.99,
             "n_conditions": 29
           },
           "rms_from_consensus_ppb": {
-            "median": 10.54,
-            "p25": 7.14,
-            "p75": 17.6,
+            "median": 10.66,
+            "p25": 7.16,
+            "p75": 17.62,
             "n_pipelines": 1356
           }
         },
@@ -2543,9 +2543,9 @@
             "n_conditions": 29
           },
           "rms_from_consensus_ppb": {
-            "median": 12.06,
-            "p25": 8.55,
-            "p75": 20.08,
+            "median": 12.01,
+            "p25": 8.61,
+            "p75": 20.44,
             "n_pipelines": 1356
           }
         }
@@ -2570,10 +2570,10 @@
       "n_valid_replicates": 500
     },
     "inter_scanner_bridge_median_pct": {
-      "estimate": 5.14,
+      "estimate": 5.13,
       "ci95": [
         3.89,
-        8.32
+        8.31
       ],
       "n_valid_replicates": 500
     },
@@ -2594,47 +2594,47 @@
       "n_valid_replicates": 500
     },
     "test_retest_local_median_pct": {
-      "estimate": 1.84,
+      "estimate": 1.81,
       "ci95": [
         1.68,
-        2.09
+        1.98
       ],
       "n_valid_replicates": 500
     },
     "test_retest_local_sd_slope_pct": {
-      "estimate": 3.2,
+      "estimate": 2.96,
       "ci95": [
         2.55,
-        3.34
+        3.09
       ],
       "n_valid_replicates": 500
     },
     "inter_scanner_local_median_pct": {
-      "estimate": 5.82,
+      "estimate": 5.75,
       "ci95": [
-        5.57,
-        6.85
+        5.56,
+        6.83
       ],
       "n_valid_replicates": 500
     },
     "inter_scanner_local_p75_pct": {
-      "estimate": 9.21,
+      "estimate": 9.18,
       "ci95": [
-        8.36,
-        11.69
+        8.34,
+        11.67
       ],
       "n_valid_replicates": 500
     },
     "inter_scanner_local_p95_pct": {
-      "estimate": 18.09,
+      "estimate": 17.8,
       "ci95": [
-        15.87,
+        15.69,
         23.9
       ],
       "n_valid_replicates": 500
     },
     "inter_scanner_share_pipelines_bridge_lower": {
-      "estimate": 0.64,
+      "estimate": 0.63,
       "ci95": [
         0.35,
         0.78
@@ -2642,31 +2642,31 @@
       "n_valid_replicates": 500
     },
     "inter_scanner_median_bridge_minus_local_pct": {
-      "estimate": -0.72,
+      "estimate": -0.68,
       "ci95": [
-        -1.99,
+        -1.93,
         1.69
       ],
       "n_valid_replicates": 500
     },
     "inter_scanner_p75_bridge_minus_local_pct": {
-      "estimate": -1.86,
+      "estimate": -1.83,
       "ci95": [
-        -4.01,
+        -3.68,
         0.99
       ],
       "n_valid_replicates": 500
     },
     "inter_scanner_p95_bridge_minus_local_pct": {
-      "estimate": -2.0,
+      "estimate": -1.71,
       "ci95": [
-        -4.86,
+        -4.51,
         4.82
       ],
       "n_valid_replicates": 500
     },
     "inter_scanner_pipelines_above_25pct_bridge_minus_local": {
-      "estimate": -5.0,
+      "estimate": -7.0,
       "ci95": [
         -34.0,
         40.0
@@ -2686,7 +2686,7 @@
         "pairs_with_run1_pct": {
           "median": 2.58,
           "p25": 2.26,
-          "p75": 3.1,
+          "p75": 3.09,
           "n_pipelines": 1356
         },
         "pairs_without_run1_pct": {
@@ -2698,21 +2698,21 @@
       },
       "local": {
         "all_pairs_pct": {
-          "median": 1.84,
-          "p25": 1.58,
-          "p75": 2.23,
+          "median": 1.81,
+          "p25": 1.56,
+          "p75": 2.2,
           "n_pipelines": 1356
         },
         "pairs_with_run1_pct": {
-          "median": 1.83,
-          "p25": 1.53,
-          "p75": 2.27,
+          "median": 1.8,
+          "p25": 1.49,
+          "p75": 2.23,
           "n_pipelines": 1356
         },
         "pairs_without_run1_pct": {
-          "median": 1.89,
-          "p25": 1.54,
-          "p75": 2.29,
+          "median": 1.87,
+          "p25": 1.51,
+          "p75": 2.25,
           "n_pipelines": 1356
         }
       }
@@ -2720,7 +2720,7 @@
     "inter_scanner": {
       "bridge": {
         "all_pairs_pct": {
-          "median": 5.14,
+          "median": 5.13,
           "p25": 3.97,
           "p75": 7.36,
           "n_pipelines": 1356
@@ -2728,33 +2728,33 @@
         "pairs_with_run1_pct": {
           "median": 5.13,
           "p25": 3.91,
-          "p75": 7.46,
+          "p75": 7.44,
           "n_pipelines": 1356
         },
         "pairs_without_run1_pct": {
           "median": 5.26,
-          "p25": 3.96,
+          "p25": 3.94,
           "p75": 7.37,
           "n_pipelines": 1356
         }
       },
       "local": {
         "all_pairs_pct": {
-          "median": 5.82,
-          "p25": 4.26,
-          "p75": 9.21,
+          "median": 5.75,
+          "p25": 4.22,
+          "p75": 9.18,
           "n_pipelines": 1356
         },
         "pairs_with_run1_pct": {
-          "median": 5.65,
-          "p25": 4.16,
-          "p75": 9.17,
+          "median": 5.6,
+          "p25": 4.1,
+          "p75": 9.02,
           "n_pipelines": 1356
         },
         "pairs_without_run1_pct": {
-          "median": 6.15,
-          "p25": 4.32,
-          "p75": 9.28,
+          "median": 6.11,
+          "p25": 4.28,
+          "p75": 9.29,
           "n_pipelines": 1356
         }
       }
@@ -2767,8 +2767,8 @@
       },
       "local": {
         "run2": 7,
-        "run1": 6,
-        "run3": 4
+        "run1": 5,
+        "run3": 5
       }
     }
   },
@@ -2905,7 +2905,7 @@
       },
       "s005001 site1-elition|site5-mr750 bridge": {
         "b0_angle_deg": 13.77,
-        "abs_slope_dev_pct": 6.3
+        "abs_slope_dev_pct": 6.29
       },
       "s005001 site1-elition|site5-mr750 local": {
         "b0_angle_deg": 13.76,
@@ -2949,7 +2949,7 @@
       },
       "s005002 site5-mr750|site5-prisma local": {
         "b0_angle_deg": 2.57,
-        "abs_slope_dev_pct": 5.49
+        "abs_slope_dev_pct": 5.48
       },
       "s006001 site1-achieva|site6-ingenia bridge": {
         "b0_angle_deg": 9.59,

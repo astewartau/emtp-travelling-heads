@@ -1,0 +1,210 @@
+{
+ "all": {
+  "Siemens vs Siemens, same site": {
+   "bridge": {
+    "slide": 2.2,
+    "dot_median": 2.2,
+    "dots": {
+     "site2-cimax – site2-skyra": 2.25,
+     "site2-prisma – site2-cimax": 2.6,
+     "site2-prisma – site2-skyra": 1.87
+    }
+   },
+   "local": {
+    "slide": 3.7,
+    "dot_median": 3.9,
+    "dots": {
+     "site2-cimax – site2-skyra": 2.84,
+     "site2-prisma – site2-cimax": 4.36,
+     "site2-prisma – site2-skyra": 3.88
+    }
+   }
+  },
+  "Philips vs Philips": {
+   "bridge": {
+    "slide": 4.4,
+    "dot_median": 4.4,
+    "dots": {
+     "site1-achieva – site6-ingenia": 4.44
+    }
+   },
+   "local": {
+    "slide": 5.1,
+    "dot_median": 5.1,
+    "dots": {
+     "site1-achieva – site6-ingenia": 5.08
+    }
+   }
+  },
+  "Philips vs Siemens": {
+   "bridge": {
+    "slide": 5.6,
+    "dot_median": 5.6,
+    "dots": {
+     "site1-achieva – site2-cimax": 4.13,
+     "site1-achieva – site2-prisma": 4.39,
+     "site1-achieva – site2-skyra": 4.44,
+     "site1-achieva – site3-prisma": 6.72,
+     "site1-achieva – site4-skyra": 10.54,
+     "site1-achieva – site5-prisma": 10.38,
+     "site1-elition – site5-prisma": 5.63
+    }
+   },
+   "local": {
+    "slide": 7.6,
+    "dot_median": 8.8,
+    "dots": {
+     "site1-achieva – site2-cimax": 9.07,
+     "site1-achieva – site2-prisma": 8.82,
+     "site1-achieva – site2-skyra": 9.15,
+     "site1-achieva – site3-prisma": 6.6,
+     "site1-achieva – site4-skyra": 8.57,
+     "site1-achieva – site5-prisma": 7.39,
+     "site1-elition – site5-prisma": 8.95
+    }
+   }
+  },
+  "GE vs Philips": {
+   "bridge": {
+    "slide": 6.4,
+    "dot_median": 5.2,
+    "dots": {
+     "site1-achieva – site3-mr750w": 4.35,
+     "site1-achieva – site5-mr750": 10.31,
+     "site1-elition – site5-mr750": 5.17
+    }
+   },
+   "local": {
+    "slide": 5.3,
+    "dot_median": 5.8,
+    "dots": {
+     "site1-achieva – site3-mr750w": 4.42,
+     "site1-achieva – site5-mr750": 6.01,
+     "site1-elition – site5-mr750": 5.78
+    }
+   }
+  },
+  "GE vs Siemens, same site": {
+   "bridge": {
+    "slide": 5.3,
+    "dot_median": 5.6,
+    "dots": {
+     "site3-mr750w – site3-prisma": 5.07,
+     "site5-mr750 – site5-prisma": 6.07
+    }
+   },
+   "local": {
+    "slide": 6.2,
+    "dot_median": 5.5,
+    "dots": {
+     "site3-mr750w – site3-prisma": 5.04,
+     "site5-mr750 – site5-prisma": 6.0
+    }
+   }
+  }
+ },
+ "good": {
+  "Siemens vs Siemens, same site": {
+   "bridge": {
+    "slide": 2.2,
+    "dot_median": 2.0,
+    "dots": {
+     "site2-cimax – site2-skyra": 2.04,
+     "site2-prisma – site2-cimax": 2.7,
+     "site2-prisma – site2-skyra": 1.94
+    }
+   },
+   "local": {
+    "slide": 4.2,
+    "dot_median": 4.8,
+    "dots": {
+     "site2-cimax – site2-skyra": 2.48,
+     "site2-prisma – site2-cimax": 4.8,
+     "site2-prisma – site2-skyra": 4.84
+    }
+   }
+  },
+  "Philips vs Philips": {
+   "bridge": {
+    "slide": 5.3,
+    "dot_median": 5.3,
+    "dots": {
+     "site1-achieva – site6-ingenia": 5.27
+    }
+   },
+   "local": {
+    "slide": 4.4,
+    "dot_median": 4.4,
+    "dots": {
+     "site1-achieva – site6-ingenia": 4.43
+    }
+   }
+  },
+  "Philips vs Siemens": {
+   "bridge": {
+    "slide": 5.2,
+    "dot_median": 4.9,
+    "dots": {
+     "site1-achieva – site2-cimax": 4.03,
+     "site1-achieva – site2-prisma": 4.33,
+     "site1-achieva – site2-skyra": 4.27,
+     "site1-achieva – site3-prisma": 10.37,
+     "site1-achieva – site4-skyra": 7.49,
+     "site1-achieva – site5-prisma": 8.56,
+     "site1-elition – site5-prisma": 4.9
+    }
+   },
+   "local": {
+    "slide": 7.0,
+    "dot_median": 7.6,
+    "dots": {
+     "site1-achieva – site2-cimax": 7.64,
+     "site1-achieva – site2-prisma": 11.3,
+     "site1-achieva – site2-skyra": 7.6,
+     "site1-achieva – site3-prisma": 12.12,
+     "site1-achieva – site4-skyra": 9.79,
+     "site1-achieva – site5-prisma": 7.39,
+     "site1-elition – site5-prisma": 6.47
+    }
+   }
+  },
+  "GE vs Philips": {
+   "bridge": {
+    "slide": 5.2,
+    "dot_median": 5.1,
+    "dots": {
+     "site1-achieva – site3-mr750w": 4.08,
+     "site1-achieva – site5-mr750": 5.88,
+     "site1-elition – site5-mr750": 5.05
+    }
+   },
+   "local": {
+    "slide": 5.7,
+    "dot_median": 6.6,
+    "dots": {
+     "site1-achieva – site3-mr750w": 4.35,
+     "site1-achieva – site5-mr750": 7.4,
+     "site1-elition – site5-mr750": 6.57
+    }
+   }
+  },
+  "GE vs Siemens, same site": {
+   "bridge": {
+    "slide": 7.0,
+    "dot_median": 8.5,
+    "dots": {
+     "site3-mr750w – site3-prisma": 10.42,
+     "site5-mr750 – site5-prisma": 6.65
+    }
+   },
+   "local": {
+    "slide": 6.2,
+    "dot_median": 8.3,
+    "dots": {
+     "site3-mr750w – site3-prisma": 11.6,
+     "site5-mr750 – site5-prisma": 5.0
+    }
+   }
+  }
+ }
+}

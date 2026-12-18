@@ -5,6 +5,7 @@ Everything quoted in the abstract is computed here from three files in data/:
   pipelines.csv           pipeline -> n_steps, method per step, QSM Challenge 2.0 scores
   regional_chi.csv.gz     per pipeline, acquisition and SynthSeg label: voxel count and mean chi (ppm),
                           referenced to the whole-brain mean of that reconstruction
+  excluded_maps.csv       pipeline, acquisition: reconstructions left out as method failures (decision D14)
 
 Region values were extracted by QSM-CI (scripts/repro_eval.py, `stats`); the pair definitions and the
 fit below reproduce that script's `fits`, so pair_fits() matches the slopes published on QSM-CI.
@@ -55,9 +56,19 @@ def good_pipelines(fraction=GOOD_PIPELINE_FRACTION):
     return sorted(x.index[x >= x.quantile(1 - fraction)])
 
 
-def regions():
-    """Long table: pipeline, acquisition, label, region, n_voxels, mean_ppm, ..."""
-    return pd.read_csv(DATA / 'regional_chi.csv.gz')
+def excluded_maps():
+    """pipeline, acquisition, reason: reconstructions left out as method failures (decision D14)."""
+    return pd.read_csv(DATA / 'excluded_maps.csv')
+
+
+def regions(include_excluded=False):
+    """Long table: pipeline, acquisition, label, region, n_voxels, mean_ppm, ...
+    Without the maps in excluded_maps.csv unless `include_excluded`; their pairs then drop out of pair_fits."""
+    reg = pd.read_csv(DATA / 'regional_chi.csv.gz')
+    if include_excluded:
+        return reg
+    ex = excluded_maps().set_index(['pipeline', 'acquisition']).index
+    return reg[~reg.set_index(['pipeline', 'acquisition']).index.isin(ex)].reset_index(drop=True)
 
 
 def bilateral(reg, region):

@@ -1,0 +1,455 @@
+{
+ "rows": [
+  {
+   "scanner": "site6-ingenia",
+   "model": "Philips Ingenia",
+   "echoes": 6,
+   "te": "3\u201330.5",
+   "voxel": "1 \u00d7 1 \u00d7 1",
+   "cls": "similar",
+   "why": "",
+   "subjects": [
+    "s006001"
+   ],
+   "local_vs_bridge": 2.9,
+   "rescan_bridge": 1.0,
+   "rescan_local": 4.2,
+   "rescan_bridge_all_runs": 1.4,
+   "rescan_local_all_runs": 3.5,
+   "n_rescan_pairs_bridge_no_run1": 1,
+   "n_rescan_pairs_local_no_run1": 1,
+   "between_bridge": 4.4,
+   "between_local": 5.1,
+   "between_bridge_no_run1": 4.3,
+   "between_local_no_run1": 5.4,
+   "between_n_pairs_no_run1": 4,
+   "between_n_subjects_no_run1": 1,
+   "between_n_pairs": 9,
+   "between_n_subjects": 1,
+   "between_partners": [
+    "site1-achieva"
+   ],
+   "between_n_pipelines": 543,
+   "n_rescan_pairs_bridge": 3,
+   "n_rescan_pairs_local": 3,
+   "n_pipelines": 543
+  },
+  {
+   "scanner": "site3-mr750w",
+   "model": "GE Discovery MR750w",
+   "echoes": 6,
+   "te": "5\u201330",
+   "voxel": "1 \u00d7 1 \u00d7 1",
+   "cls": "similar",
+   "why": "",
+   "subjects": [
+    "s003001"
+   ],
+   "local_vs_bridge": 3.0,
+   "rescan_bridge": 3.3,
+   "rescan_local": 3.8,
+   "rescan_bridge_all_runs": 2.9,
+   "rescan_local_all_runs": 3.4,
+   "n_rescan_pairs_bridge_no_run1": 1,
+   "n_rescan_pairs_local_no_run1": 1,
+   "between_bridge": 5.9,
+   "between_local": 5.6,
+   "between_bridge_no_run1": 6.0,
+   "between_local_no_run1": 5.4,
+   "between_n_pairs_no_run1": 8,
+   "between_n_subjects_no_run1": 1,
+   "between_n_pairs": 18,
+   "between_n_subjects": 1,
+   "between_partners": [
+    "site1-achieva",
+    "site3-prisma"
+   ],
+   "between_n_pipelines": 543,
+   "n_rescan_pairs_bridge": 3,
+   "n_rescan_pairs_local": 3,
+   "n_pipelines": 543
+  },
+  {
+   "scanner": "site3-prisma",
+   "model": "Siemens Prisma",
+   "echoes": 8,
+   "te": "3.56\u201334",
+   "voxel": "1 \u00d7 1 \u00d7 1",
+   "cls": "similar",
+   "why": "",
+   "subjects": [
+    "s003001"
+   ],
+   "local_vs_bridge": 3.1,
+   "rescan_bridge": 1.8,
+   "rescan_local": 2.1,
+   "rescan_bridge_all_runs": 2.6,
+   "rescan_local_all_runs": 2.2,
+   "n_rescan_pairs_bridge_no_run1": 1,
+   "n_rescan_pairs_local_no_run1": 1,
+   "between_bridge": 6.6,
+   "between_local": 6.3,
+   "between_bridge_no_run1": 6.4,
+   "between_local_no_run1": 6.9,
+   "between_n_pairs_no_run1": 8,
+   "between_n_subjects_no_run1": 1,
+   "between_n_pairs": 18,
+   "between_n_subjects": 1,
+   "between_partners": [
+    "site1-achieva",
+    "site3-mr750w"
+   ],
+   "between_n_pipelines": 543,
+   "n_rescan_pairs_bridge": 3,
+   "n_rescan_pairs_local": 3,
+   "n_pipelines": 543
+  },
+  {
+   "scanner": "site1-achieva",
+   "model": "Philips Achieva dStream",
+   "echoes": 5,
+   "te": "5.5\u201329.5",
+   "voxel": "1 \u00d7 1 \u00d7 1",
+   "cls": "similar",
+   "why": "",
+   "subjects": [
+    "s002001",
+    "s003001",
+    "s004001",
+    "s005002",
+    "s006001"
+   ],
+   "local_vs_bridge": 3.3,
+   "rescan_bridge": 1.6,
+   "rescan_local": 1.1,
+   "rescan_bridge_all_runs": 2.3,
+   "rescan_local_all_runs": 1.3,
+   "n_rescan_pairs_bridge_no_run1": 5,
+   "n_rescan_pairs_local_no_run1": 5,
+   "between_bridge": 5.5,
+   "between_local": 6.6,
+   "between_bridge_no_run1": 5.5,
+   "between_local_no_run1": 7.0,
+   "between_n_pairs_no_run1": 36,
+   "between_n_subjects_no_run1": 5,
+   "between_n_pairs": 81,
+   "between_n_subjects": 5,
+   "between_partners": [
+    "site2-cimax",
+    "site2-prisma",
+    "site2-skyra",
+    "site3-mr750w",
+    "site3-prisma",
+    "site4-skyra",
+    "site5-mr750",
+    "site5-prisma",
+    "site6-ingenia"
+   ],
+   "between_n_pipelines": 543,
+   "n_rescan_pairs_bridge": 15,
+   "n_rescan_pairs_local": 15,
+   "n_pipelines": 543
+  },
+  {
+   "scanner": "site1-elition",
+   "model": "Philips Ingenia Elition X",
+   "echoes": 5,
+   "te": "5.5\u201329.5",
+   "voxel": "1 \u00d7 1 \u00d7 1",
+   "cls": "similar",
+   "why": "",
+   "subjects": [
+    "s005001"
+   ],
+   "local_vs_bridge": 3.5,
+   "rescan_bridge": 2.0,
+   "rescan_local": 1.8,
+   "rescan_bridge_all_runs": 4.9,
+   "rescan_local_all_runs": 1.7,
+   "n_rescan_pairs_bridge_no_run1": 1,
+   "n_rescan_pairs_local_no_run1": 1,
+   "between_bridge": 5.4,
+   "between_local": 7.7,
+   "between_bridge_no_run1": 6.1,
+   "between_local_no_run1": 7.5,
+   "between_n_pairs_no_run1": 8,
+   "between_n_subjects_no_run1": 1,
+   "between_n_pairs": 18,
+   "between_n_subjects": 1,
+   "between_partners": [
+    "site5-mr750",
+    "site5-prisma"
+   ],
+   "between_n_pipelines": 543,
+   "n_rescan_pairs_bridge": 3,
+   "n_rescan_pairs_local": 3,
+   "n_pipelines": 543
+  },
+  {
+   "scanner": "site5-mr750",
+   "model": "GE Discovery MR750",
+   "echoes": 8,
+   "te": "4.12\u201336",
+   "voxel": "0.94 \u00d7 0.94 \u00d7 1",
+   "cls": "borderline",
+   "why": "0.94 mm in-plane, 8 echoes (0.88\u00d7 vol.)",
+   "subjects": [
+    "s005001",
+    "s005002"
+   ],
+   "local_vs_bridge": 4.7,
+   "rescan_bridge": 3.0,
+   "rescan_local": 2.3,
+   "rescan_bridge_all_runs": 2.6,
+   "rescan_local_all_runs": 1.5,
+   "n_rescan_pairs_bridge_no_run1": 2,
+   "n_rescan_pairs_local_no_run1": 2,
+   "between_bridge": 6.5,
+   "between_local": 7.2,
+   "between_bridge_no_run1": 6.1,
+   "between_local_no_run1": 7.0,
+   "between_n_pairs_no_run1": 16,
+   "between_n_subjects_no_run1": 2,
+   "between_n_pairs": 36,
+   "between_n_subjects": 2,
+   "between_partners": [
+    "site1-achieva",
+    "site1-elition",
+    "site5-prisma"
+   ],
+   "between_n_pipelines": 543,
+   "n_rescan_pairs_bridge": 6,
+   "n_rescan_pairs_local": 6,
+   "n_pipelines": 543
+  },
+  {
+   "scanner": "site4-skyra",
+   "model": "Siemens Skyra",
+   "echoes": 5,
+   "te": "5\u201329",
+   "voxel": "1 \u00d7 1 \u00d7 2",
+   "cls": "different",
+   "why": "2 mm slices (2\u00d7 vol.)",
+   "subjects": [
+    "s004001"
+   ],
+   "local_vs_bridge": 5.7,
+   "rescan_bridge": 2.3,
+   "rescan_local": 2.3,
+   "rescan_bridge_all_runs": 3.3,
+   "rescan_local_all_runs": 2.6,
+   "n_rescan_pairs_bridge_no_run1": 1,
+   "n_rescan_pairs_local_no_run1": 1,
+   "between_bridge": 10.7,
+   "between_local": 8.6,
+   "between_bridge_no_run1": 10.4,
+   "between_local_no_run1": 9.4,
+   "between_n_pairs_no_run1": 4,
+   "between_n_subjects_no_run1": 1,
+   "between_n_pairs": 9,
+   "between_n_subjects": 1,
+   "between_partners": [
+    "site1-achieva"
+   ],
+   "between_n_pipelines": 537,
+   "n_rescan_pairs_bridge": 3,
+   "n_rescan_pairs_local": 3,
+   "n_pipelines": 543
+  },
+  {
+   "scanner": "site5-prisma",
+   "model": "Siemens Prisma Fit",
+   "echoes": 8,
+   "te": "6.28\u201334.7",
+   "voxel": "0.75 \u00d7 0.75 \u00d7 1",
+   "cls": "different",
+   "why": "0.75 mm in-plane, 8 echoes (0.56\u00d7 vol.)",
+   "subjects": [
+    "s005001",
+    "s005002"
+   ],
+   "local_vs_bridge": 7.0,
+   "rescan_bridge": 1.5,
+   "rescan_local": 1.5,
+   "rescan_bridge_all_runs": 2.2,
+   "rescan_local_all_runs": 1.7,
+   "n_rescan_pairs_bridge_no_run1": 2,
+   "n_rescan_pairs_local_no_run1": 2,
+   "between_bridge": 6.6,
+   "between_local": 7.6,
+   "between_bridge_no_run1": 7.1,
+   "between_local_no_run1": 7.7,
+   "between_n_pairs_no_run1": 16,
+   "between_n_subjects_no_run1": 2,
+   "between_n_pairs": 36,
+   "between_n_subjects": 2,
+   "between_partners": [
+    "site1-achieva",
+    "site1-elition",
+    "site5-mr750"
+   ],
+   "between_n_pipelines": 543,
+   "n_rescan_pairs_bridge": 6,
+   "n_rescan_pairs_local": 6,
+   "n_pipelines": 543
+  },
+  {
+   "scanner": "site2-skyra",
+   "model": "Siemens Skyra Fit",
+   "echoes": 1,
+   "te": "17",
+   "voxel": "0.8 \u00d7 0.8 \u00d7 0.8",
+   "cls": "different",
+   "why": "single echo, 0.8 mm (0.51\u00d7 vol.)",
+   "subjects": [
+    "s002001"
+   ],
+   "local_vs_bridge": 9.4,
+   "rescan_bridge": 1.3,
+   "rescan_local": 2.2,
+   "rescan_bridge_all_runs": 2.1,
+   "rescan_local_all_runs": 2.6,
+   "n_rescan_pairs_bridge_no_run1": 1,
+   "n_rescan_pairs_local_no_run1": 1,
+   "between_bridge": 2.6,
+   "between_local": 4.3,
+   "between_bridge_no_run1": 2.5,
+   "between_local_no_run1": 4.8,
+   "between_n_pairs_no_run1": 12,
+   "between_n_subjects_no_run1": 1,
+   "between_n_pairs": 27,
+   "between_n_subjects": 1,
+   "between_partners": [
+    "site1-achieva",
+    "site2-cimax",
+    "site2-prisma"
+   ],
+   "between_n_pipelines": 543,
+   "n_rescan_pairs_bridge": 3,
+   "n_rescan_pairs_local": 3,
+   "n_pipelines": 543
+  },
+  {
+   "scanner": "site2-prisma",
+   "model": "Siemens Prisma Fit",
+   "echoes": 1,
+   "te": "17",
+   "voxel": "0.8 \u00d7 0.8 \u00d7 0.8",
+   "cls": "different",
+   "why": "single echo, 0.8 mm (0.51\u00d7 vol.)",
+   "subjects": [
+    "s002001"
+   ],
+   "local_vs_bridge": 9.5,
+   "rescan_bridge": 2.2,
+   "rescan_local": 1.5,
+   "rescan_bridge_all_runs": 2.3,
+   "rescan_local_all_runs": 3.0,
+   "n_rescan_pairs_bridge_no_run1": 1,
+   "n_rescan_pairs_local_no_run1": 1,
+   "between_bridge": 2.7,
+   "between_local": 5.0,
+   "between_bridge_no_run1": 3.0,
+   "between_local_no_run1": 5.4,
+   "between_n_pairs_no_run1": 12,
+   "between_n_subjects_no_run1": 1,
+   "between_n_pairs": 27,
+   "between_n_subjects": 1,
+   "between_partners": [
+    "site1-achieva",
+    "site2-cimax",
+    "site2-skyra"
+   ],
+   "between_n_pipelines": 543,
+   "n_rescan_pairs_bridge": 3,
+   "n_rescan_pairs_local": 3,
+   "n_pipelines": 543
+  },
+  {
+   "scanner": "site2-cimax",
+   "model": "Siemens Cima.X",
+   "echoes": 1,
+   "te": "17",
+   "voxel": "0.8 \u00d7 0.8 \u00d7 0.8",
+   "cls": "different",
+   "why": "single echo, 0.8 mm (0.51\u00d7 vol.)",
+   "subjects": [
+    "s002001"
+   ],
+   "local_vs_bridge": 9.9,
+   "rescan_bridge": 1.6,
+   "rescan_local": 4.4,
+   "rescan_bridge_all_runs": 2.6,
+   "rescan_local_all_runs": 3.7,
+   "n_rescan_pairs_bridge_no_run1": 1,
+   "n_rescan_pairs_local_no_run1": 1,
+   "between_bridge": 3.0,
+   "between_local": 4.9,
+   "between_bridge_no_run1": 3.0,
+   "between_local_no_run1": 4.9,
+   "between_n_pairs_no_run1": 12,
+   "between_n_subjects_no_run1": 1,
+   "between_n_pairs": 27,
+   "between_n_subjects": 1,
+   "between_partners": [
+    "site1-achieva",
+    "site2-prisma",
+    "site2-skyra"
+   ],
+   "between_n_pipelines": 543,
+   "n_rescan_pairs_bridge": 3,
+   "n_rescan_pairs_local": 3,
+   "n_pipelines": 543
+  }
+ ],
+ "spread": {
+  "local_vs_bridge": [
+   2.9,
+   9.9
+  ],
+  "rescan_bridge": [
+   1.0,
+   3.3
+  ],
+  "rescan_local": [
+   1.1,
+   4.4
+  ],
+  "between_bridge": [
+   2.6,
+   10.7
+  ],
+  "between_local": [
+   4.3,
+   8.6
+  ],
+  "rescan_bridge_all_runs": [
+   1.4,
+   4.9
+  ],
+  "rescan_local_all_runs": [
+   1.3,
+   3.7
+  ],
+  "between_bridge_no_run1": [
+   2.5,
+   10.4
+  ],
+  "between_local_no_run1": [
+   4.8,
+   9.4
+  ],
+  "rescan_bridge_median_over_scanners": 1.8,
+  "rescan_local_median_over_scanners": 2.2,
+  "between_bridge_median_over_scanners": 5.5,
+  "between_local_median_over_scanners": 6.3,
+  "rescan_bridge_all_runs_median_over_scanners": 2.6,
+  "rescan_local_all_runs_median_over_scanners": 2.6,
+  "between_bridge_no_run1_median_over_scanners": 6.0,
+  "between_local_no_run1_median_over_scanners": 6.9,
+  "rescan_n_scanners_local_above_bridge": 5,
+  "between_n_scanners_local_above_bridge": 8,
+  "rescan_all_runs_n_scanners_local_above_bridge": 5,
+  "between_no_run1_n_scanners_local_above_bridge": 9
+ }
+}

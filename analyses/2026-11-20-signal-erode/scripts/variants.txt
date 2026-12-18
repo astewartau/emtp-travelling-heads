@@ -1,0 +1,7 @@
+base none
+e1 erode:1
+e3 erode:3
+seL signal-erode:0.70:3:1
+seD signal-erode:0.80:5:1
+seS signal-erode:0.85:8:1
+seD3 signal-erode:0.80:5:3

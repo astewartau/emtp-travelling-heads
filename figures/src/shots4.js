@@ -6,7 +6,7 @@ const ROWS = VER ? ['WH-QSM (QSM.rs)', 'HD-QSM (QSM.rs)', 'MEDI (QSM.rs)', 'iLSQ
                  : ['WH-QSM (QSM.rs)', 'HD-QSM (QSM.rs)', 'MEDI (QSM.rs)', 'iLSQR (STI Suite)', 'RTS (QSM.rs)', 'TKD (QSM.rs)', 'LPCNN (PyTorch)', 'QSMnet+ (TensorFlow)'];
 const COLS = VER ? ['SHARP (QSM.rs)', 'V-SHARP (QSM.rs)', 'PDF (QSM.rs)', 'RESHARP (QSM.rs)', 'LBV (QSM.rs)']
                  : ['SHARP (QSM.rs)', 'V-SHARP (STI Suite)', 'PDF (QSM.rs)', 'RESHARP (QSM.rs)', 'LBV (QSM.rs)'];
-const NPIPE = VER ? 996 : 638;
+const NPIPE = VER === "v11" ? 996 : VER ? 1356 : 638;
 (async () => {
   const b = await chromium.launch();
   const ctx = await b.newContext({viewport:{width:1440,height:1000}, colorScheme:'light', deviceScaleFactor:3});
@@ -21,13 +21,22 @@ const NPIPE = VER ? 996 : 638;
   await p.waitForTimeout(4000);
   await p.addStyleTag({content: 'header, nav, .sticky, [class*="sticky"], [class*="fixed"] {position: static !important}'});
   const res = await p.evaluate(({ROWS, COLS, NPIPE}) => {
-    const lab = [...document.querySelectorAll('div')].find(e => e.children.length === 0 && e.textContent.trim() === 'WH-QSM (QSM.rs)');
-    const grid = lab.parentElement.parentElement;
+    const lab = [...document.querySelectorAll('div, span')].find(e => e.children.length === 0 && e.textContent.trim() === 'WH-QSM (QSM.rs)');
+    let grid = lab.parentElement;   // the nearest CSS-grid ancestor holds the matrix cells (the site's markup changed after v11)
+    while (grid && getComputedStyle(grid).display !== 'grid') grid = grid.parentElement;
     const ncol = getComputedStyle(grid).gridTemplateColumns.split(' ').length;
-    const kids = [...grid.children];
-    // rows of the grid: either each child is a row wrapper, or the grid is flat (row-major cells)
-    const start = kids.findIndex(c => c.textContent.trim() === 'SHARP (QSM.rs)') - 1;
-    const rows = []; for (let i = start; i + ncol <= kids.length; i += ncol) rows.push(kids.slice(i, i + ncol));
+    // Cells may sit in display:contents row wrappers (site markup after v11): flatten them, then rebuild the rows
+    // from the cells' positions on the page.
+    const cellsOf = (el) => [...el.children].flatMap(c => c.tagName === 'TEMPLATE' ? [] :
+      getComputedStyle(c).display === 'contents' ? cellsOf(c) : [c]);
+    const kids = cellsOf(grid).filter(c => c.getBoundingClientRect().height > 0);
+    const head = kids.slice(0, ncol);   // corner + column headers come first in DOM order (their tops differ: rotated labels)
+    const byTop = new Map();
+    kids.slice(ncol).forEach(c => { const t = Math.round(c.getBoundingClientRect().top); if (!byTop.has(t)) byTop.set(t, []); byTop.get(t).push(c); });
+    const rows = [...byTop.entries()].sort((x, y) => x[0] - y[0]).map(([, r]) => r.sort((x, y) => x.getBoundingClientRect().left - y.getBoundingClientRect().left))
+      .filter(r => r.length === ncol);
+    rows.unshift(head);
+    const start = 0;
     const header = rows[0];
     const hTexts = header.map(c => c.textContent.trim());
     const rowLab = (r) => { const leaf = [...r[0].querySelectorAll('*'), r[0]].find(e => e.children.length === 0 && e.textContent.trim()); return leaf ? leaf.textContent.trim() : ''; };
